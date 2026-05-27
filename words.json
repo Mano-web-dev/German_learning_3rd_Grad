@@ -1,0 +1,4966 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lektion 1",
+      "categories": {
+        "der": [
+          {
+            "german": "Abend",
+            "arabic": "المساء"
+          },
+          {
+            "german": "Ausdruck",
+            "arabic": "مصطلح"
+          },
+          {
+            "german": "Abflug",
+            "arabic": "إقلاع"
+          },
+          {
+            "german": "Ausflug",
+            "arabic": "رحلة قصيرة"
+          },
+          {
+            "german": "Abschied",
+            "arabic": "الوداع"
+          },
+          {
+            "german": "Ausgang",
+            "arabic": "مخرج"
+          },
+          {
+            "german": "Absender",
+            "arabic": "الراسل"
+          },
+          {
+            "german": "Ausweis",
+            "arabic": "إثبات شخصية"
+          },
+          {
+            "german": "Anfang",
+            "arabic": "البداية"
+          },
+          {
+            "german": "Automat",
+            "arabic": "ماكينة"
+          },
+          {
+            "german": "Angestellte",
+            "arabic": "موظف"
+          },
+          {
+            "german": "Automechaniker",
+            "arabic": "ميكانيكي سيارات"
+          },
+          {
+            "german": "Anruf",
+            "arabic": "إتصال تلفيوني"
+          },
+          {
+            "german": "Badeanzug",
+            "arabic": "مايوه"
+          },
+          {
+            "german": "Anrufer",
+            "arabic": "المتصل"
+          },
+          {
+            "german": "Balkon",
+            "arabic": "البالكونة"
+          },
+          {
+            "german": "Anrufbeantworter",
+            "arabic": "جهاز المجيب الآلي"
+          },
+          {
+            "german": "Bahnhof",
+            "arabic": "محطة القطار"
+          },
+          {
+            "german": "Anschluss",
+            "arabic": "وصلة / خط اتصال"
+          },
+          {
+            "german": "Bahnsteig",
+            "arabic": "رصيف المحطة"
+          },
+          {
+            "german": "Anzug",
+            "arabic": "بدلة"
+          },
+          {
+            "german": "Bauch",
+            "arabic": "بطن"
+          },
+          {
+            "german": "Apparat",
+            "arabic": "جهاز"
+          },
+          {
+            "german": "Bauchschmerz",
+            "arabic": "ألم البطن"
+          },
+          {
+            "german": "Appetit",
+            "arabic": "الشهية"
+          },
+          {
+            "german": "Baum",
+            "arabic": "شجرة"
+          },
+          {
+            "german": "Apfel",
+            "arabic": "التفاح"
+          },
+          {
+            "german": "Becher",
+            "arabic": "كأس"
+          },
+          {
+            "german": "Aquafitnesskurs",
+            "arabic": "كورس لياقة بدنية مائي"
+          },
+          {
+            "german": "Beginn",
+            "arabic": "بداية"
+          },
+          {
+            "german": "Arbeiter",
+            "arabic": "العامل"
+          },
+          {
+            "german": "Bekannte",
+            "arabic": "أحد المعارف"
+          },
+          {
+            "german": "Architekt",
+            "arabic": "مهندس معماري"
+          },
+          {
+            "german": "Berg",
+            "arabic": "جبل"
+          },
+          {
+            "german": "Arm",
+            "arabic": "ذراع"
+          },
+          {
+            "german": "Beruf",
+            "arabic": "الوظيفة"
+          },
+          {
+            "german": "Artikel",
+            "arabic": "الأداة"
+          },
+          {
+            "german": "Bescheid",
+            "arabic": "قرار / علم"
+          },
+          {
+            "german": "Arzt",
+            "arabic": "الطبيب"
+          },
+          {
+            "german": "Besuch",
+            "arabic": "زيارة"
+          },
+          {
+            "german": "Arzttermin",
+            "arabic": "موعد مع الطبيب"
+          },
+          {
+            "german": "Besucher",
+            "arabic": "زائر"
+          }
+        ],
+        "das": [
+          {
+            "german": "Abendessen",
+            "arabic": "العشاء"
+          },
+          {
+            "german": "Baby",
+            "arabic": "طفل رضيع"
+          },
+          {
+            "german": "Abendkleid",
+            "arabic": "فستان سهرة"
+          },
+          {
+            "german": "Bad",
+            "arabic": "الحمام"
+          },
+          {
+            "german": "Accessorie",
+            "arabic": "إكسسوار"
+          },
+          {
+            "german": "Badezimmer",
+            "arabic": "الحمام"
+          },
+          {
+            "german": "Alter",
+            "arabic": "العمر / السن"
+          },
+          {
+            "german": "Befinden",
+            "arabic": "الحالة / الوضع"
+          },
+          {
+            "german": "Angebot",
+            "arabic": "العرض"
+          },
+          {
+            "german": "Bein",
+            "arabic": "الساق"
+          },
+          {
+            "german": "Apartment",
+            "arabic": "الشقة"
+          },
+          {
+            "german": "Beispiel",
+            "arabic": "مثال"
+          },
+          {
+            "german": "Arbeiten",
+            "arabic": "العمل"
+          },
+          {
+            "german": "Bett",
+            "arabic": "السرير"
+          },
+          {
+            "german": "Arbeitszimmer",
+            "arabic": "حجرة المكتب"
+          },
+          {
+            "german": "Bezahlen",
+            "arabic": "الدفع"
+          },
+          {
+            "german": "Aspirin",
+            "arabic": "إسبرين"
+          },
+          {
+            "german": "Bild",
+            "arabic": "الصورة"
+          },
+          {
+            "german": "Auge",
+            "arabic": "عين"
+          },
+          {
+            "german": "Boot",
+            "arabic": "مركب"
+          },
+          {
+            "german": "Ausland",
+            "arabic": "الخارج"
+          },
+          {
+            "german": "Auslandspraktikum",
+            "arabic": "التدريب في الخارج"
+          },
+          {
+            "german": "Brot",
+            "arabic": "خبز"
+          },
+          {
+            "german": "Brötchen",
+            "arabic": "خبز صغير (فينو)"
+          },
+          {
+            "german": "Auto",
+            "arabic": "سيارة"
+          },
+          {
+            "german": "Bundesland",
+            "arabic": "ولاية"
+          },
+          {
+            "german": "Au-pair-mädchen",
+            "arabic": "جليسة أطفال"
+          },
+          {
+            "german": "Buch",
+            "arabic": "كتاب"
+          }
+        ],
+        "die": [
+          {
+            "german": "Abendkasse",
+            "arabic": "شباك التذاكر المسائي"
+          },
+          {
+            "german": "Arztpraxis",
+            "arabic": "عيادة الطبيب"
+          },
+          {
+            "german": "Abfahrt",
+            "arabic": "قيام / تحرك"
+          },
+          {
+            "german": "Aufgabe",
+            "arabic": "مهمة / واجب"
+          },
+          {
+            "german": "Absage",
+            "arabic": "إلغاء"
+          },
+          {
+            "german": "Ausbildung",
+            "arabic": "تدريب"
+          },
+          {
+            "german": "Abteilung",
+            "arabic": "قسم"
+          },
+          {
+            "german": "Aussage",
+            "arabic": "المقولة / الخبر"
+          },
+          {
+            "german": "Achtung",
+            "arabic": "تحذير"
+          },
+          {
+            "german": "Auskunft",
+            "arabic": "معلومة"
+          },
+          {
+            "german": "Adresse",
+            "arabic": "عنوان"
+          },
+          {
+            "german": "Aussprache",
+            "arabic": "النطق"
+          },
+          {
+            "german": "Aktion",
+            "arabic": "حركة / فعل"
+          },
+          {
+            "german": "Auswahl",
+            "arabic": "الاختيار"
+          },
+          {
+            "german": "Aktivität",
+            "arabic": "نشاط"
+          },
+          {
+            "german": "Autobahn",
+            "arabic": "الطريق السريع"
+          },
+          {
+            "german": "Ampel",
+            "arabic": "إشارة مرور"
+          },
+          {
+            "german": "Autovermietung",
+            "arabic": "تأجير السيارات"
+          },
+          {
+            "german": "Anfrage",
+            "arabic": "إستفسار"
+          },
+          {
+            "german": "Anweisung",
+            "arabic": "إرشاد"
+          },
+          {
+            "german": "Ankunft",
+            "arabic": "وصول"
+          },
+          {
+            "german": "Anzeige",
+            "arabic": "إعلان"
+          },
+          {
+            "german": "Anmeldung",
+            "arabic": "التسجيل"
+          },
+          {
+            "german": "Apotheke",
+            "arabic": "صيدلية"
+          },
+          {
+            "german": "Anrede",
+            "arabic": "مقدمة الخطاب"
+          },
+          {
+            "german": "Arbeit",
+            "arabic": "العمل"
+          },
+          {
+            "german": "Anreise",
+            "arabic": "قيام برحلة إلى"
+          },
+          {
+            "german": "Arbeitszeit",
+            "arabic": "أوقات العمل"
+          },
+          {
+            "german": "Ansage",
+            "arabic": "إذاعة"
+          },
+          {
+            "german": "Architektin",
+            "arabic": "مهندسة معمارية"
+          },
+          {
+            "german": "Antwort",
+            "arabic": "إجابة / رد"
+          },
+          {
+            "german": "Architektur",
+            "arabic": "فن العمارة"
+          }
+        ],
+        "verben": [
+          {
+            "german": "abfahren",
+            "arabic": "يرحل"
+          },
+          {
+            "german": "backen",
+            "arabic": "يخبز"
+          },
+          {
+            "german": "abfliegen",
+            "arabic": "تقلع الطائرة"
+          },
+          {
+            "german": "abgeben",
+            "arabic": "يعطي / يسلم"
+          },
+          {
+            "german": "abholen",
+            "arabic": "يحضر / يستلم شخص أو شيء"
+          },
+          {
+            "german": "absagen",
+            "arabic": "يرفض الدعوة / يلغي"
+          },
+          {
+            "german": "baden",
+            "arabic": "يستحم"
+          },
+          {
+            "german": "besuchen",
+            "arabic": "يزور"
+          },
+          {
+            "german": "bezahlen",
+            "arabic": "يدفع"
+          },
+          {
+            "german": "begrüßen",
+            "arabic": "يلقي التحية"
+          },
+          {
+            "german": "arbeiten",
+            "arabic": "يعمل"
+          },
+          {
+            "german": "bekommen",
+            "arabic": "يحصل على"
+          },
+          {
+            "german": "anbieten",
+            "arabic": "يعرض / يقدم"
+          },
+          {
+            "german": "beantworten",
+            "arabic": "يجاوب"
+          },
+          {
+            "german": "ändern",
+            "arabic": "يغير"
+          },
+          {
+            "german": "bedeuten",
+            "arabic": "يعني"
+          },
+          {
+            "german": "anfangen",
+            "arabic": "يبدأ"
+          },
+          {
+            "german": "beginnen",
+            "arabic": "يبدأ"
+          },
+          {
+            "german": "ankommen",
+            "arabic": "يصل"
+          },
+          {
+            "german": "beschreiben",
+            "arabic": "يصف"
+          },
+          {
+            "german": "ankreuzen",
+            "arabic": "يضع علامة"
+          },
+          {
+            "german": "besichtigen",
+            "arabic": "يزور معالم"
+          },
+          {
+            "german": "anmachen",
+            "arabic": "يشغل النور / الجهاز"
+          },
+          {
+            "german": "bestehen",
+            "arabic": "يجتاز الامتحان"
+          },
+          {
+            "german": "anprobieren",
+            "arabic": "يقيس / يجرب الملابس"
+          },
+          {
+            "german": "buchen",
+            "arabic": "يحجز"
+          },
+          {
+            "german": "anrufen",
+            "arabic": "يتصل تلفونياً"
+          },
+          {
+            "german": "buchstabieren",
+            "arabic": "يتهجى"
+          },
+          {
+            "german": "antworten",
+            "arabic": "يجيب"
+          },
+          {
+            "german": "bitten",
+            "arabic": "يرجو / يطلب"
+          },
+          {
+            "german": "anziehen",
+            "arabic": "يرتدي"
+          },
+          {
+            "german": "bleiben",
+            "arabic": "يبقى"
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "aber",
+            "arabic": "لكن"
+          },
+          {
+            "german": "billig",
+            "arabic": "رخيص"
+          },
+          {
+            "german": "allein",
+            "arabic": "بمفرده"
+          },
+          {
+            "german": "dahin",
+            "arabic": "إلى هناك"
+          },
+          {
+            "german": "alt",
+            "arabic": "قديم / عجوز"
+          },
+          {
+            "german": "das macht nichts",
+            "arabic": "لا يهم / لا بأس"
+          },
+          {
+            "german": "anders",
+            "arabic": "مختلف"
+          },
+          {
+            "german": "deprimiert",
+            "arabic": "مكتئب / محبط"
+          },
+          {
+            "german": "auch",
+            "arabic": "أيضاً"
+          },
+          {
+            "german": "bald",
+            "arabic": "قريباً"
+          },
+          {
+            "german": "beide",
+            "arabic": "كلاهما"
+          },
+          {
+            "german": "dick",
+            "arabic": "سمين / متورم"
+          },
+          {
+            "german": "doch",
+            "arabic": "بلى / إلا"
+          },
+          {
+            "german": "dort",
+            "arabic": "هناك"
+          },
+          {
+            "german": "dringend",
+            "arabic": "ضروري / عاجل / حتمي"
+          },
+          {
+            "german": "berühmt",
+            "arabic": "مشهور"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "title": "Lektion 2",
+      "categories": {
+        "der": [
+          {
+            "german": "Betreff",
+            "arabic": "موضوع الخطاب"
+          },
+          {
+            "german": "Empfänger",
+            "arabic": "المستلم"
+          },
+          {
+            "german": "Bleistift",
+            "arabic": "قلم رصاص"
+          },
+          {
+            "german": "Englischkurs",
+            "arabic": "كورس لغة إنجليزية"
+          },
+          {
+            "german": "Blick",
+            "arabic": "نظرة"
+          },
+          {
+            "german": "Erfolge",
+            "arabic": "نجاح"
+          },
+          {
+            "german": "Blumenladen",
+            "arabic": "محل زهور"
+          },
+          {
+            "german": "Erwachsene",
+            "arabic": "البالغ"
+          },
+          {
+            "german": "Brief",
+            "arabic": "خطاب"
+          },
+          {
+            "german": "Esstisch",
+            "arabic": "مائدة الطعام"
+          },
+          {
+            "german": "Brieffreund",
+            "arabic": "صديق مراسلة"
+          },
+          {
+            "german": "Experte",
+            "arabic": "الخبير"
+          },
+          {
+            "german": "Bruder",
+            "arabic": "الأخ"
+          },
+          {
+            "german": "Fahrer",
+            "arabic": "سائق"
+          },
+          {
+            "german": "Buchladen",
+            "arabic": "مكتبة"
+          },
+          {
+            "german": "Fahrgast",
+            "arabic": "راكب القطار"
+          },
+          {
+            "german": "Bus",
+            "arabic": "حافلة"
+          },
+          {
+            "german": "Fahrkartenautomat",
+            "arabic": "ماكينة بيع التذاكر"
+          },
+          {
+            "german": "Chef",
+            "arabic": "رئيس"
+          },
+          {
+            "german": "Fahrplan",
+            "arabic": "جدول المواعيد"
+          },
+          {
+            "german": "Fahrradständer",
+            "arabic": "مكان انتظار الدراجات"
+          },
+          {
+            "german": "Doktor",
+            "arabic": "دكتور"
+          },
+          {
+            "german": "Dom",
+            "arabic": "كنيسة"
+          },
+          {
+            "german": "Fahrradverleih",
+            "arabic": "تأجير الدراجات"
+          },
+          {
+            "german": "Drucker",
+            "arabic": "طابعة"
+          },
+          {
+            "german": "Familienname",
+            "arabic": "اسم العائلة"
+          },
+          {
+            "german": "Durst",
+            "arabic": "العطش"
+          },
+          {
+            "german": "Familienstand",
+            "arabic": "الحالة الإجتماعية"
+          },
+          {
+            "german": "Ehemann",
+            "arabic": "زوج"
+          },
+          {
+            "german": "Fan",
+            "arabic": "مشجع / مغرم بـ"
+          },
+          {
+            "german": "Einkauf",
+            "arabic": "التسوق"
+          },
+          {
+            "german": "Fehler",
+            "arabic": "الخطأ"
+          },
+          {
+            "german": "Feiertag",
+            "arabic": "عيد"
+          },
+          {
+            "german": "Eingang",
+            "arabic": "مدخل"
+          },
+          {
+            "german": "Ferienjob",
+            "arabic": "وظيفة في الإجازة"
+          },
+          {
+            "german": "Eintritt",
+            "arabic": "دخول"
+          },
+          {
+            "german": "Fernseher",
+            "arabic": "التلفاز"
+          },
+          {
+            "german": "Eintrittspreis",
+            "arabic": "سعر الدخول"
+          },
+          {
+            "german": "Finger",
+            "arabic": "إصبع"
+          },
+          {
+            "german": "Elektroherd",
+            "arabic": "البوتجاز الكهربائي"
+          },
+          {
+            "german": "Fisch",
+            "arabic": "السمك"
+          },
+          {
+            "german": "Elektriker",
+            "arabic": "كهربائي"
+          }
+        ],
+        "das": [
+          {
+            "german": "Café",
+            "arabic": "مقهى"
+          },
+          {
+            "german": "Essen",
+            "arabic": "الطعام / الأكل / وجبة جاهزة"
+          },
+          {
+            "german": "Computerspiel",
+            "arabic": "ألعاب كمبيوتر"
+          },
+          {
+            "german": "Esszimmer",
+            "arabic": "حجرة الطعام"
+          },
+          {
+            "german": "Dampfbad",
+            "arabic": "حمام بخار"
+          },
+          {
+            "german": "Event",
+            "arabic": "الحدث"
+          },
+          {
+            "german": "Datum / Daten",
+            "arabic": "تاريخ"
+          },
+          {
+            "german": "Extra",
+            "arabic": "إضافي"
+          },
+          {
+            "german": "Dessert",
+            "arabic": "حلو أو فاكهة"
+          },
+          {
+            "german": "Fahrrad",
+            "arabic": "دراجة"
+          },
+          {
+            "german": "Deutschbuch",
+            "arabic": "كتاب اللغة الألمانية"
+          },
+          {
+            "german": "Fahrradschloss",
+            "arabic": "قفل الدراجة"
+          },
+          {
+            "german": "Deutsch-Zertifikat",
+            "arabic": "شهادة في اللغة الألمانية"
+          },
+          {
+            "german": "Familienfest",
+            "arabic": "عيد أسري"
+          },
+          {
+            "german": "Ding",
+            "arabic": "شيء"
+          },
+          {
+            "german": "Fenster",
+            "arabic": "شباك"
+          },
+          {
+            "german": "Diktat",
+            "arabic": "إملاء"
+          },
+          {
+            "german": "Ferienhaus",
+            "arabic": "منزل لقضاء الإجازة"
+          },
+          {
+            "german": "Doppelzimmer",
+            "arabic": "حجرة بسريرين"
+          },
+          {
+            "german": "Fernsehen",
+            "arabic": "مشاهدة التلفاز"
+          },
+          {
+            "german": "Ei",
+            "arabic": "البيض"
+          },
+          {
+            "german": "Fernsehprogramm",
+            "arabic": "برنامج تلفزيوني"
+          },
+          {
+            "german": "Einkaufen",
+            "arabic": "التسوق"
+          },
+          {
+            "german": "Einzelzimmer",
+            "arabic": "حجرة لشخص واحد"
+          },
+          {
+            "german": "Fertiggericht",
+            "arabic": "وجبة جاهزة"
+          },
+          {
+            "german": "Fest",
+            "arabic": "احتفال"
+          },
+          {
+            "german": "Feuer",
+            "arabic": "نار"
+          }
+        ],
+        "die": [
+          {
+            "german": "Begrüßung",
+            "arabic": "التحية"
+          },
+          {
+            "german": "Damen",
+            "arabic": "سيدة"
+          },
+          {
+            "german": "Bekannte",
+            "arabic": "أحد المعارف"
+          },
+          {
+            "german": "Damenkleidung",
+            "arabic": "ملابس حريمي"
+          },
+          {
+            "german": "Bewertung",
+            "arabic": "التقييم"
+          },
+          {
+            "german": "Dauer",
+            "arabic": "المدة"
+          },
+          {
+            "german": "Bibliothek",
+            "arabic": "مكتبة"
+          },
+          {
+            "german": "Depression",
+            "arabic": "الاكتئاب"
+          },
+          {
+            "german": "Birne",
+            "arabic": "كمثرى"
+          },
+          {
+            "german": "Deutsche",
+            "arabic": "سيدة ألمانية"
+          },
+          {
+            "german": "Bitte",
+            "arabic": "رجاء / طلب"
+          },
+          {
+            "german": "Dienstleistung",
+            "arabic": "خدمة"
+          },
+          {
+            "german": "Blume",
+            "arabic": "وردة"
+          },
+          {
+            "german": "Disko",
+            "arabic": "ديسكو"
+          },
+          {
+            "german": "Bluse",
+            "arabic": "بلوزة"
+          },
+          {
+            "german": "Dosen",
+            "arabic": "علبة"
+          },
+          {
+            "german": "Briefmarke",
+            "arabic": "طابع بريد"
+          },
+          {
+            "german": "Brieftasche",
+            "arabic": "المحفظة"
+          },
+          {
+            "german": "Drogerie",
+            "arabic": "محل بيع أدوات التجميل والمنظفات"
+          },
+          {
+            "german": "Dusche",
+            "arabic": "الدش"
+          },
+          {
+            "german": "Einladung",
+            "arabic": "عزومة / دعوة"
+          },
+          {
+            "german": "Eintrittskarte",
+            "arabic": "تذكرة الدخول"
+          },
+          {
+            "german": "Entfernung",
+            "arabic": "المسافة"
+          },
+          {
+            "german": "Empfehlung",
+            "arabic": "توصية"
+          },
+          {
+            "german": "Firma / Firmen",
+            "arabic": "شركة"
+          },
+          {
+            "german": "Flasche",
+            "arabic": "زجاجة"
+          },
+          {
+            "german": "Flugbegleiterin",
+            "arabic": "مضيفة طيران"
+          },
+          {
+            "german": "Fragen",
+            "arabic": "السؤال"
+          },
+          {
+            "german": "Frau",
+            "arabic": "السيدة"
+          }
+        ],
+        "verben": [
+          {
+            "german": "brauchen",
+            "arabic": "يحتاج"
+          },
+          {
+            "german": "erzählen",
+            "arabic": "يحكي"
+          },
+          {
+            "german": "bringen",
+            "arabic": "يحضر"
+          },
+          {
+            "german": "geht",
+            "arabic": "تسير الأمور"
+          },
+          {
+            "german": "danken",
+            "arabic": "يشكر"
+          },
+          {
+            "german": "es gibt",
+            "arabic": "يوجد"
+          },
+          {
+            "german": "dauern",
+            "arabic": "يستغرق"
+          },
+          {
+            "german": "essen",
+            "arabic": "يأكل"
+          },
+          {
+            "german": "denken",
+            "arabic": "يفكر / يعتقد"
+          },
+          {
+            "german": "fahren",
+            "arabic": "يسافر"
+          },
+          {
+            "german": "einkaufen",
+            "arabic": "يتسوق"
+          },
+          {
+            "german": "feiern",
+            "arabic": "يحتفل"
+          },
+          {
+            "german": "einladen",
+            "arabic": "يدعو"
+          },
+          {
+            "german": "finden",
+            "arabic": "يجد"
+          },
+          {
+            "german": "einsteigen",
+            "arabic": "يركب مواصلة"
+          },
+          {
+            "german": "fliegen",
+            "arabic": "يطير"
+          },
+          {
+            "german": "enden",
+            "arabic": "ينتهي"
+          },
+          {
+            "german": "formulieren",
+            "arabic": "يصوغ"
+          },
+          {
+            "german": "entscheiden",
+            "arabic": "يتخذ قرار"
+          },
+          {
+            "german": "fotografieren",
+            "arabic": "يصور"
+          },
+          {
+            "german": "erklären",
+            "arabic": "يشرح / يوضح"
+          },
+          {
+            "german": "fragen",
+            "arabic": "يسأل"
+          },
+          {
+            "german": "erledigen",
+            "arabic": "ينجز / يقضي"
+          },
+          {
+            "german": "sich freuen",
+            "arabic": "يفرح"
+          },
+          {
+            "german": "erreichen",
+            "arabic": "يصل"
+          },
+          {
+            "german": "frühstücken",
+            "arabic": "يفطر"
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "ein bisschen",
+            "arabic": "القليل من"
+          },
+          {
+            "german": "frei",
+            "arabic": "فاضي / حر"
+          },
+          {
+            "german": "einfach",
+            "arabic": "ببساطة / سهل"
+          },
+          {
+            "german": "einmal",
+            "arabic": "مرة"
+          },
+          {
+            "german": "fremd",
+            "arabic": "غريب"
+          },
+          {
+            "german": "freundlich",
+            "arabic": "ودود"
+          },
+          {
+            "german": "einzeln",
+            "arabic": "منفرد"
+          },
+          {
+            "german": "freut mich",
+            "arabic": "يسعدني"
+          },
+          {
+            "german": "eng",
+            "arabic": "ضيق"
+          },
+          {
+            "german": "froh",
+            "arabic": "سعيد"
+          },
+          {
+            "german": "Entschuldigung",
+            "arabic": "معذرة"
+          },
+          {
+            "german": "früher",
+            "arabic": "زمان / سابقاً"
+          },
+          {
+            "german": "erlaubt",
+            "arabic": "مسموح"
+          },
+          {
+            "german": "geboren",
+            "arabic": "اتولد"
+          },
+          {
+            "german": "fit",
+            "arabic": "يتمتع بلياقة بدنية"
+          },
+          {
+            "german": "gebraucht",
+            "arabic": "مستعمل"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Lektion 3",
+      "categories": {
+        "der": [
+          {
+            "german": "Garten",
+            "arabic": "حديقة"
+          },
+          {
+            "german": "Gast",
+            "arabic": "ضيف"
+          },
+          {
+            "german": "Geburtstag",
+            "arabic": "عيد ميلاد"
+          },
+          {
+            "german": "Gutschein",
+            "arabic": "قسيمة شراء / كوبون"
+          },
+          {
+            "german": "Hamburger",
+            "arabic": "هامبرجر"
+          },
+          {
+            "german": "Herbst",
+            "arabic": "الخريف"
+          },
+          {
+            "german": "Herr",
+            "arabic": "سيد"
+          },
+          {
+            "german": "Himmel",
+            "arabic": "السماء"
+          },
+          {
+            "german": "Hund",
+            "arabic": "كلب"
+          },
+          {
+            "german": "Hunger",
+            "arabic": "الجوع"
+          },
+          {
+            "german": "Kaffee",
+            "arabic": "قهوة"
+          },
+          {
+            "german": "Kakao",
+            "arabic": "كاكاو"
+          },
+          {
+            "german": "Kalender",
+            "arabic": "نتيجة / تقويم"
+          },
+          {
+            "german": "Kindergarten",
+            "arabic": "روضة أطفال"
+          },
+          {
+            "german": "Kiosk",
+            "arabic": "كشك"
+          },
+          {
+            "german": "Kollege",
+            "arabic": "زميل عمل"
+          },
+          {
+            "german": "Kopf",
+            "arabic": "رأس"
+          },
+          {
+            "german": "Kopfschmerz",
+            "arabic": "صداع / ألم رأس"
+          },
+          {
+            "german": "Kuchen",
+            "arabic": "كيك / كعكة"
+          },
+          {
+            "german": "Kunde",
+            "arabic": "زبون / عميل"
+          },
+          {
+            "german": "Kurs",
+            "arabic": "دورة تعليمية"
+          },
+          {
+            "german": "Laden",
+            "arabic": "محل / متجر"
+          },
+          {
+            "german": "Löffel",
+            "arabic": "ملعقة"
+          },
+          {
+            "german": "Magen",
+            "arabic": "معدة"
+          },
+          {
+            "german": "Mantel",
+            "arabic": "معطف / بالطو"
+          },
+          {
+            "german": "Markt",
+            "arabic": "سوق"
+          },
+          {
+            "german": "Mensch",
+            "arabic": "إنسان"
+          },
+          {
+            "german": "Monat",
+            "arabic": "شهر"
+          },
+          {
+            "german": "Morgen",
+            "arabic": "الصباح"
+          },
+          {
+            "german": "Mund",
+            "arabic": "فم"
+          }
+        ],
+        "das": [
+          {
+            "german": "Gepäck",
+            "arabic": "أمتعة السفر"
+          },
+          {
+            "german": "Geschäft",
+            "arabic": "محل / شركة"
+          },
+          {
+            "german": "Geschenk",
+            "arabic": "هدية"
+          },
+          {
+            "german": "Gespräch",
+            "arabic": "محادثة / حوار"
+          },
+          {
+            "german": "Getränk",
+            "arabic": "مشروب"
+          },
+          {
+            "german": "Glas",
+            "arabic": "كوب زجاجي"
+          },
+          {
+            "german": "Gleis",
+            "arabic": "رصيف القطار (السكة)"
+          },
+          {
+            "german": "Glück",
+            "arabic": "الحظ / السعادة"
+          },
+          {
+            "german": "Haar",
+            "arabic": "شعر"
+          },
+          {
+            "german": "Hähnchen",
+            "arabic": "دجاجة مشوية"
+          },
+          {
+            "german": "Haus",
+            "arabic": "منزل"
+          },
+          {
+            "german": "Haustier",
+            "arabic": "حيوان أليف"
+          },
+          {
+            "german": "Hobby",
+            "arabic": "هواية"
+          },
+          {
+            "german": "Hotel",
+            "arabic": "فندق"
+          },
+          {
+            "german": "Jahr",
+            "arabic": "سنة / عام"
+          },
+          {
+            "german": "Jugendherberge",
+            "arabic": "بيت الشباب"
+          },
+          {
+            "german": "Kilo",
+            "arabic": "كيلو"
+          },
+          {
+            "german": "Kind",
+            "arabic": "طفل"
+          },
+          {
+            "german": "Kino",
+            "arabic": "سينما"
+          },
+          {
+            "german": "Kleid",
+            "arabic": "فستان"
+          },
+          {
+            "german": "Konzert",
+            "arabic": "حفلة موسيقية"
+          },
+          {
+            "german": "Krankenhaus",
+            "arabic": "مستشفى"
+          },
+          {
+            "german": "Land",
+            "arabic": "بلد / ريف"
+          },
+          {
+            "german": "Leben",
+            "arabic": "الحياة"
+          },
+          {
+            "german": "Licht",
+            "arabic": "ضوء / نور"
+          },
+          {
+            "german": "Lied",
+            "arabic": "أغنية"
+          },
+          {
+            "german": "Mädchen",
+            "arabic": "فتاة / بنت"
+          },
+          {
+            "german": "Messer",
+            "arabic": "سكين"
+          },
+          {
+            "german": "Mineralwasser",
+            "arabic": "مياه معدنية"
+          },
+          {
+            "german": "Museum",
+            "arabic": "متحف"
+          },
+          {
+            "german": "Müsli",
+            "arabic": "كورن فليكس / موسلي"
+          }
+        ],
+        "die": [
+          {
+            "german": "Gabel",
+            "arabic": "شوكة"
+          },
+          {
+            "german": "Garage",
+            "arabic": "جراج"
+          },
+          {
+            "german": "Gebühr",
+            "arabic": "رسوم"
+          },
+          {
+            "german": "Gegend",
+            "arabic": "منطقة / ناحية"
+          },
+          {
+            "german": "Geschichte",
+            "arabic": "قصة / تاريخ"
+          },
+          {
+            "german": "Geschwister (Pl.)",
+            "arabic": "إخوة وأخوات"
+          },
+          {
+            "german": "Gesundheit",
+            "arabic": "الصحة"
+          },
+          {
+            "german": "Gitarre",
+            "arabic": "جيتار"
+          },
+          {
+            "german": "Größe",
+            "arabic": "مقاس / حجم"
+          },
+          {
+            "german": "Grippe",
+            "arabic": "إنفلونزا"
+          },
+          {
+            "german": "Gymnastik",
+            "arabic": "جمباز / تمارين بدنية"
+          },
+          {
+            "german": "Haltestelle",
+            "arabic": "محطة أتوبيس / ترام"
+          },
+          {
+            "german": "Hand",
+            "arabic": "يد"
+          },
+          {
+            "german": "Handtasche",
+            "arabic": "حقيبة يد"
+          },
+          {
+            "german": "Hauptstadt",
+            "arabic": "عاصمة"
+          },
+          {
+            "german": "Hausaufgabe",
+            "arabic": "واجب منزلي"
+          },
+          {
+            "german": "Heimat",
+            "arabic": "الوطن"
+          },
+          {
+            "german": "Heizung",
+            "arabic": "تدفئة"
+          },
+          {
+            "german": "Hose",
+            "arabic": "بنطلون"
+          },
+          {
+            "german": "Idee",
+            "arabic": "فكرة"
+          },
+          {
+            "german": "Information",
+            "arabic": "معلومة / استعلام"
+          },
+          {
+            "german": "Insel",
+            "arabic": "جزيرة"
+          },
+          {
+            "german": "Jacke",
+            "arabic": "جاكيت"
+          },
+          {
+            "german": "Karte",
+            "arabic": "كارت / تذكرة / خريطة"
+          },
+          {
+            "german": "Kartoffel",
+            "arabic": "بطاطس"
+          },
+          {
+            "german": "Kasse",
+            "arabic": "خزينة / شباك دفع"
+          },
+          {
+            "german": "Katze",
+            "arabic": "قطة"
+          },
+          {
+            "german": "Kirche",
+            "arabic": "كنيسة"
+          },
+          {
+            "german": "Klasse",
+            "arabic": "فصل مدرسي / درجة"
+          },
+          {
+            "german": "Kleidung",
+            "arabic": "ملابس"
+          },
+          {
+            "german": "Klinik",
+            "arabic": "عيادة / مستشفى تخصصي"
+          },
+          {
+            "german": "Küche",
+            "arabic": "مطبخ"
+          },
+          {
+            "german": "Kultur",
+            "arabic": "ثقافة"
+          },
+          {
+            "german": "Kunst",
+            "arabic": "فني / فن"
+          },
+          {
+            "german": "Lampe",
+            "arabic": "لمبة / مصباح"
+          },
+          {
+            "german": "Landschaft",
+            "arabic": "منظر طبيعي"
+          },
+          {
+            "german": "Liebe",
+            "arabic": "الحب"
+          },
+          {
+            "german": "Limonade",
+            "arabic": "ليمونادة"
+          },
+          {
+            "german": "Linie",
+            "arabic": "خط (أتوبيس/مترو)"
+          },
+          {
+            "german": "Liste",
+            "arabic": "قائمة"
+          },
+          {
+            "german": "Lust",
+            "arabic": "رغبة"
+          },
+          {
+            "german": "Medizin",
+            "arabic": "الطب / دواء"
+          },
+          {
+            "german": "Meinung",
+            "arabic": "رأي"
+          },
+          {
+            "german": "Milch",
+            "arabic": "لبن / حليب"
+          },
+          {
+            "german": "Mode",
+            "arabic": "موضة"
+          },
+          {
+            "german": "Mutter",
+            "arabic": "الأم"
+          }
+        ],
+        "verben": [
+          {
+            "german": "glauben",
+            "arabic": "يعتقد / يظن"
+          },
+          {
+            "german": "gratulieren",
+            "arabic": "يهنئ"
+          },
+          {
+            "german": "grillen",
+            "arabic": "يشوي"
+          },
+          {
+            "german": "haben",
+            "arabic": "يملك / لديه"
+          },
+          {
+            "german": "halten",
+            "arabic": "يتوقف / يمسك"
+          },
+          {
+            "german": "heiraten",
+            "arabic": "يتزوج"
+          },
+          {
+            "german": "heißen",
+            "arabic": "يسمى / يدعى"
+          },
+          {
+            "german": "helfen",
+            "arabic": "يساعد"
+          },
+          {
+            "german": "holen",
+            "arabic": "يحضر"
+          },
+          {
+            "german": "hören",
+            "arabic": "يسمع"
+          },
+          {
+            "german": "husten",
+            "arabic": "يسعل / يكح"
+          },
+          {
+            "german": "informieren",
+            "arabic": "إخبار / يستعلم"
+          },
+          {
+            "german": "interessieren",
+            "arabic": "يهتم بـ"
+          },
+          {
+            "german": "joggen",
+            "arabic": "يركض / يهرول"
+          },
+          {
+            "german": "kaufen",
+            "arabic": "يشتري"
+          },
+          {
+            "german": "kennen",
+            "arabic": "يعرف"
+          },
+          {
+            "german": "kennenlernen",
+            "arabic": "يتعرف على"
+          },
+          {
+            "german": "kochen",
+            "arabic": "يطبخ"
+          },
+          {
+            "german": "kommen",
+            "arabic": "يأتي"
+          },
+          {
+            "german": "können",
+            "arabic": "يستطيع"
+          },
+          {
+            "german": "kosten",
+            "arabic": "يتكلف / يتذوق"
+          },
+          {
+            "german": "lachen",
+            "arabic": "يضحك"
+          },
+          {
+            "german": "laufen",
+            "arabic": "يجري / يمشي"
+          },
+          {
+            "german": "leben",
+            "arabic": "يعيش"
+          },
+          {
+            "german": "legen",
+            "arabic": "يضع أفقياً"
+          },
+          {
+            "german": "lernen",
+            "arabic": "يتعلم / يذاكر"
+          },
+          {
+            "german": "lesen",
+            "arabic": "يقرأ"
+          },
+          {
+            "german": "lieben",
+            "arabic": "يحب"
+          },
+          {
+            "german": "liegen",
+            "arabic": "يقع / يوجد أفقياً"
+          },
+          {
+            "german": "machen",
+            "arabic": "يفعل / يصنع"
+          },
+          {
+            "german": "meinen",
+            "arabic": "يقصد / يعني"
+          },
+          {
+            "german": "mieten",
+            "arabic": "يستأجر"
+          },
+          {
+            "german": "mitbringen",
+            "arabic": "يحضر معه"
+          },
+          {
+            "german": "mitkommen",
+            "arabic": "يأتي مع"
+          },
+          {
+            "german": "mitnehmen",
+            "arabic": "يأخذ معه"
+          },
+          {
+            "german": "möchten",
+            "arabic": "يرغب"
+          },
+          {
+            "german": "mögen",
+            "arabic": "يحب / يفضل"
+          },
+          {
+            "german": "müssen",
+            "arabic": "يجب"
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "ganz",
+            "arabic": "تماما / كل"
+          },
+          {
+            "german": "gern",
+            "arabic": "بسرور / رغبة"
+          },
+          {
+            "german": "gesund",
+            "arabic": "سليم / بصحة جيدة"
+          },
+          {
+            "german": "glücklich",
+            "arabic": "سعيد / محظوظ"
+          },
+          {
+            "german": "groß",
+            "arabic": "كبير / طويل القامة"
+          },
+          {
+            "german": "gut",
+            "arabic": "جيد"
+          },
+          {
+            "german": "halb",
+            "arabic": "نصف"
+          },
+          {
+            "german": "hässlich",
+            "arabic": "قبيح"
+          },
+          {
+            "german": "heiß",
+            "arabic": "حار / ساخن جدا"
+          },
+          {
+            "german": "hell",
+            "arabic": "مضيء / فاتح"
+          },
+          {
+            "german": "heute",
+            "arabic": "اليوم"
+          },
+          {
+            "german": "hier",
+            "arabic": "هنا"
+          },
+          {
+            "german": "höflich",
+            "arabic": "مهذب"
+          },
+          {
+            "german": "interessant",
+            "arabic": "مثير للاهتمام"
+          },
+          {
+            "german": "ja",
+            "arabic": "نعم"
+          },
+          {
+            "german": "jetzt",
+            "arabic": "الآن"
+          },
+          {
+            "german": "jung",
+            "arabic": "شاب / صغير السن"
+          },
+          {
+            "german": "kalt",
+            "arabic": "بارد"
+          },
+          {
+            "german": "kaputt",
+            "arabic": "خربان / معطل"
+          },
+          {
+            "german": "kein",
+            "arabic": "أداة نفي النكرة"
+          },
+          {
+            "german": "klar",
+            "arabic": "واضح"
+          },
+          {
+            "german": "klein",
+            "arabic": "صغير"
+          },
+          {
+            "german": "klug",
+            "arabic": "ذكي"
+          },
+          {
+            "german": "komisch",
+            "arabic": "غريب / مضحك"
+          },
+          {
+            "german": "krank",
+            "arabic": "مريض"
+          },
+          {
+            "german": "kurz",
+            "arabic": "قصير"
+          },
+          {
+            "german": "lang",
+            "arabic": "طويل"
+          },
+          {
+            "german": "langsam",
+            "arabic": "بطيء"
+          },
+          {
+            "german": "langweilig",
+            "arabic": "ممل"
+          },
+          {
+            "german": "laut",
+            "arabic": "عال (صوت)"
+          },
+          {
+            "german": "leicht",
+            "arabic": "سهل / خفيف"
+          },
+          {
+            "german": "leise",
+            "arabic": "منخفض (صوت)"
+          },
+          {
+            "german": "lustig",
+            "arabic": "مرح / ممتع"
+          },
+          {
+            "german": "man",
+            "arabic": "المرء"
+          },
+          {
+            "german": "mehr",
+            "arabic": "أكثر"
+          },
+          {
+            "german": "modern",
+            "arabic": "حديث"
+          },
+          {
+            "german": "müde",
+            "arabic": "متعب / مرهق"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "title": "Lektion 4",
+      "categories": {
+        "der": [
+          {
+            "german": "Nachbar",
+            "arabic": "الجار"
+          },
+          {
+            "german": "Name",
+            "arabic": "الاسم"
+          },
+          {
+            "german": "November",
+            "arabic": "نوفمبر"
+          },
+          {
+            "german": "Oktober",
+            "arabic": "أكتوبر"
+          },
+          {
+            "german": "Opa",
+            "arabic": "الجد"
+          },
+          {
+            "german": "Ort",
+            "arabic": "المكان / الموقع"
+          },
+          {
+            "german": "Pass",
+            "arabic": "جواز السفر"
+          },
+          {
+            "german": "Pfeffer",
+            "arabic": "الفلفل الاسود"
+          },
+          {
+            "german": "Platz",
+            "arabic": "مكان / ميدان / مقعد"
+          },
+          {
+            "german": "Preis",
+            "arabic": "السعر / الجائزة"
+          },
+          {
+            "german": "Pullover",
+            "arabic": "بلوفر / سترة"
+          },
+          {
+            "german": "Radiergummi",
+            "arabic": "ممحاة / أستيكة"
+          },
+          {
+            "german": "Regen",
+            "arabic": "المطر"
+          },
+          {
+            "german": "Reis",
+            "arabic": "الأرز"
+          },
+          {
+            "german": "Rock",
+            "arabic": "تنورة / جيب"
+          },
+          {
+            "german": "Salat",
+            "arabic": "سلطة"
+          },
+          {
+            "german": "Satz",
+            "arabic": "جملة"
+          },
+          {
+            "german": "Schlüssel",
+            "arabic": "مفتاح"
+          },
+          {
+            "german": "Schmerz",
+            "arabic": "الألم"
+          },
+          {
+            "german": "Schnee",
+            "arabic": "الجليد / الثلج"
+          },
+          {
+            "german": "Schrank",
+            "arabic": "دولاب / خزانة"
+          },
+          {
+            "german": "Schuh",
+            "arabic": "حذاء"
+          },
+          {
+            "german": "Schüler",
+            "arabic": "تلميذ"
+          },
+          {
+            "german": "See",
+            "arabic": "بحيرة"
+          },
+          {
+            "german": "September",
+            "arabic": "سبتمبر"
+          },
+          {
+            "german": "Sohn",
+            "arabic": "ابن"
+          },
+          {
+            "german": "Sommer",
+            "arabic": "الصيف"
+          },
+          {
+            "german": "Spaß",
+            "arabic": "المتعة / المرح"
+          },
+          {
+            "german": "Spaziergang",
+            "arabic": "نزهة مشياً على الأقدام"
+          },
+          {
+            "german": "Sport",
+            "arabic": "الرياضة"
+          },
+          {
+            "german": "Stift",
+            "arabic": "قلم"
+          },
+          {
+            "german": "Strand",
+            "arabic": "شاطئ"
+          },
+          {
+            "german": "Strom",
+            "arabic": "التيار الكهربائي"
+          },
+          {
+            "german": "Student",
+            "arabic": "طالب جامعي"
+          },
+          {
+            "german": "Stuhl",
+            "arabic": "كرسي"
+          },
+          {
+            "german": "Supermarkt",
+            "arabic": "سوبر ماركت"
+          },
+          {
+            "german": "Tag",
+            "arabic": "اليوم"
+          },
+          {
+            "german": "Tee",
+            "arabic": "شاي"
+          },
+          {
+            "german": "Termin",
+            "arabic": "موعد"
+          },
+          {
+            "german": "Test",
+            "arabic": "اختبار"
+          },
+          {
+            "german": "Tisch",
+            "arabic": "منضدة / طاولة"
+          },
+          {
+            "german": "Topf",
+            "arabic": "حلة / وعاء طهي"
+          },
+          {
+            "german": "Tourismus",
+            "arabic": "السياحة"
+          },
+          {
+            "german": "Vater",
+            "arabic": "الأب"
+          },
+          {
+            "german": "Wein",
+            "arabic": "نبيذ / خمر"
+          },
+          {
+            "german": "Wind",
+            "arabic": "الرياح"
+          },
+          {
+            "german": "Wunsch",
+            "arabic": "أمنية / رغبة"
+          },
+          {
+            "german": "Zug",
+            "arabic": "قطار"
+          }
+        ],
+        "das": [
+          {
+            "german": "Nachbarland",
+            "arabic": "بلد مجاور"
+          },
+          {
+            "german": "Neujahr",
+            "arabic": "رأس السنة"
+          },
+          {
+            "german": "Nichtraucher",
+            "arabic": "مكان لغير المدخنين"
+          },
+          {
+            "german": "Obst",
+            "arabic": "الفاكهة"
+          },
+          {
+            "german": "Öl",
+            "arabic": "الزيت"
+          },
+          {
+            "german": "Ohr",
+            "arabic": "الأذن"
+          },
+          {
+            "german": "Paket",
+            "arabic": "طرد بريدي"
+          },
+          {
+            "german": "Papier",
+            "arabic": "الورق"
+          },
+          {
+            "german": "Parfüm",
+            "arabic": "عطر"
+          },
+          {
+            "german": "Parkhaus",
+            "arabic": "مبنى متعدد الطوابق لانتظار السيارات"
+          },
+          {
+            "german": "Passfoto",
+            "arabic": "صورة شخصية لجواز السفر"
+          },
+          {
+            "german": "Pfund",
+            "arabic": "رطل / نصف كيلو"
+          },
+          {
+            "german": "Picknick",
+            "arabic": "نزهة خلوية"
+          },
+          {
+            "german": "Plakat",
+            "arabic": "ملصق إعلاني"
+          },
+          {
+            "german": "Problem",
+            "arabic": "مشكلة"
+          },
+          {
+            "german": "Produkt",
+            "arabic": "منتج"
+          },
+          {
+            "german": "Programm",
+            "arabic": "برنامج"
+          },
+          {
+            "german": "Projekt",
+            "arabic": "مشروع"
+          },
+          {
+            "german": "Prospekt",
+            "arabic": "كتيب دعائي / منشور"
+          },
+          {
+            "german": "Radio",
+            "arabic": "راديو"
+          },
+          {
+            "german": "Rathaus",
+            "arabic": "مبنى البلدية"
+          },
+          {
+            "german": "Rätsel",
+            "arabic": "لغز / فزورة"
+          },
+          {
+            "german": "Rezept",
+            "arabic": "وصفة طبية / روشتة / وصفة طعام"
+          },
+          {
+            "german": "Restaurant",
+            "arabic": "مطعم"
+          },
+          {
+            "german": "Rindfleisch",
+            "arabic": "لحم بقري"
+          },
+          {
+            "german": "Salz",
+            "arabic": "الملح"
+          },
+          {
+            "german": "Schaf",
+            "arabic": "خروف / غنم"
+          },
+          {
+            "german": "Schiff",
+            "arabic": "سفينة"
+          },
+          {
+            "german": "Schild",
+            "arabic": "لوحة / لافتة إرشادية"
+          },
+          {
+            "german": "Schloss",
+            "arabic": "قفل / قصر"
+          },
+          {
+            "german": "Schnitzel",
+            "arabic": "شنيتزل / بفتيك"
+          },
+          {
+            "german": "Schwimmbad",
+            "arabic": "حمّام سباحة"
+          },
+          {
+            "german": "Semester",
+            "arabic": "فصل دراسي جامعي"
+          },
+          {
+            "german": "Sofa",
+            "arabic": "أريكة / كنبة"
+          },
+          {
+            "german": "Spiel",
+            "arabic": "لعبة / مباراة"
+          },
+          {
+            "german": "Sportzentrum",
+            "arabic": "مركز رياضي"
+          },
+          {
+            "german": "Stadion",
+            "arabic": "استاد / ملعب"
+          },
+          {
+            "german": "Stadtzentrum",
+            "arabic": "مركز المدينة / وسط البلد"
+          },
+          {
+            "german": "Steak",
+            "arabic": "شريحة لحم مشوي"
+          },
+          {
+            "german": "Stück",
+            "arabic": "قطعة"
+          },
+          {
+            "german": "Tablet",
+            "arabic": "تابلت / كمبيوتر لوحي"
+          },
+          {
+            "german": "Tal",
+            "arabic": "وادي"
+          },
+          {
+            "german": "Taxi",
+            "arabic": "تاكسي"
+          },
+          {
+            "german": "Team",
+            "arabic": "فريق"
+          },
+          {
+            "german": "Telefon",
+            "arabic": "هاتف"
+          },
+          {
+            "german": "Tennis",
+            "arabic": "تنس"
+          },
+          {
+            "german": "Theater",
+            "arabic": "مسرح"
+          },
+          {
+            "german": "Ticket",
+            "arabic": "تذكرة"
+          },
+          {
+            "german": "Tier",
+            "arabic": "حيوان"
+          },
+          {
+            "german": "Toilettenpapier",
+            "arabic": "ورق تواليت"
+          },
+          {
+            "german": "Trinkgeld",
+            "arabic": "بقشيش / إكرامية"
+          },
+          {
+            "german": "T-Shirt",
+            "arabic": "تيشيرت"
+          },
+          {
+            "german": "Wetter",
+            "arabic": "الطقس / الجو"
+          },
+          {
+            "german": "Wort",
+            "arabic": "كلمة"
+          },
+          {
+            "german": "Zimmer",
+            "arabic": "حجرة / غرفة"
+          }
+        ],
+        "die": [
+          {
+            "german": "Nachbarin",
+            "arabic": "جارة"
+          },
+          {
+            "german": "Nachricht",
+            "arabic": "رسالة / خبر / نبأ"
+          },
+          {
+            "german": "Nacht",
+            "arabic": "الليل"
+          },
+          {
+            "german": "Nase",
+            "arabic": "الأنف"
+          },
+          {
+            "german": "Natur",
+            "arabic": "الطبيعة"
+          },
+          {
+            "german": "Nudel",
+            "arabic": "معكرونة"
+          },
+          {
+            "german": "Nummer",
+            "arabic": "رقم"
+          },
+          {
+            "german": "Oma",
+            "arabic": "الجدة"
+          },
+          {
+            "german": "Orange",
+            "arabic": "برتقالة"
+          },
+          {
+            "german": "Ordnung",
+            "arabic": "النظام / الترتيب"
+          },
+          {
+            "german": "Ostsee",
+            "arabic": "بحر البلطيق"
+          },
+          {
+            "german": "Packung",
+            "arabic": "عبوة / باكو"
+          },
+          {
+            "german": "Pause",
+            "arabic": "استراحة / فسحة"
+          },
+          {
+            "german": "Pension",
+            "arabic": "بنسيون / فندق صغير"
+          },
+          {
+            "german": "Person",
+            "arabic": "شخص"
+          },
+          {
+            "german": "Pfanne",
+            "arabic": "مقلاة / طاسة"
+          },
+          {
+            "german": "Pille",
+            "arabic": "حبوب الدواء / برشام"
+          },
+          {
+            "german": "Pizza",
+            "arabic": "بيتزا"
+          },
+          {
+            "german": "Platte",
+            "arabic": "لوحة / أسطوانة / طبق كبير للتقديم"
+          },
+          {
+            "german": "Polizei",
+            "arabic": "الشرطة"
+          },
+          {
+            "german": "Pommes frites (Pl.)",
+            "arabic": "بطاطس مقلية"
+          },
+          {
+            "german": "Portion",
+            "arabic": "وجبة / حصة طعام معينة"
+          },
+          {
+            "german": "Post",
+            "arabic": "البريد / مكتب البريد"
+          },
+          {
+            "german": "Postkarte",
+            "arabic": "بطاقة بريدية"
+          },
+          {
+            "german": "Praxis",
+            "arabic": "عيادة طبية / ممارسة عملية"
+          },
+          {
+            "german": "Prüfung",
+            "arabic": "امتحان / اختبار"
+          },
+          {
+            "german": "Puppe",
+            "arabic": "دمية / عروسة لعبة"
+          },
+          {
+            "german": "Quittung",
+            "arabic": "إيصال / فاتورة مخالصة"
+          },
+          {
+            "german": "Rechnung",
+            "arabic": "حساب / فاتورة"
+          },
+          {
+            "german": "Regel",
+            "arabic": "قاعدة"
+          },
+          {
+            "german": "Reise",
+            "arabic": "رحلة / سفرية"
+          },
+          {
+            "german": "Reparatur",
+            "arabic": "إصلاح"
+          },
+          {
+            "german": "Reservierung",
+            "arabic": "حجز"
+          },
+          {
+            "german": "Rezeption",
+            "arabic": "الاستقبال"
+          },
+          {
+            "german": "Richtung",
+            "arabic": "اتجاه"
+          },
+          {
+            "german": "Rose",
+            "arabic": "وردة"
+          },
+          {
+            "german": "Rundfahrt",
+            "arabic": "جولة سياحية دائرية"
+          },
+          {
+            "german": "Sache",
+            "arabic": "شيء / أمر / غرض"
+          },
+          {
+            "german": "Sahne",
+            "arabic": "قشدة / كريمة"
+          },
+          {
+            "german": "Sammlung",
+            "arabic": "مجموعة / تشكيلة مقتنيات"
+          },
+          {
+            "german": "S-Bahn",
+            "arabic": "قطار الضواحي السريع"
+          },
+          {
+            "german": "Schachtel",
+            "arabic": "علبة صغيرة / كرتونة"
+          },
+          {
+            "german": "Schokolade",
+            "arabic": "شوكولاتة"
+          },
+          {
+            "german": "Schule",
+            "arabic": "مدرسة"
+          },
+          {
+            "german": "Schwester",
+            "arabic": "الأخت"
+          },
+          {
+            "german": "Sehenswürdigkeit",
+            "arabic": "معلم سياحي مشهور"
+          },
+          {
+            "german": "Seife",
+            "arabic": "صابون"
+          },
+          {
+            "german": "Sendung",
+            "arabic": "برنامج إذاعي أو تلفزيوني / إرسالية"
+          },
+          {
+            "german": "Sonne",
+            "arabic": "الشمس"
+          },
+          {
+            "german": "Soße",
+            "arabic": "صلصة / صوص"
+          },
+          {
+            "german": "Speisekarte",
+            "arabic": "قائمة الطعام / المنيو"
+          },
+          {
+            "german": "Sportart",
+            "arabic": "نوع الرياضة"
+          },
+          {
+            "german": "Stadt",
+            "arabic": "مدينة"
+          },
+          {
+            "german": "Straße",
+            "arabic": "شارع"
+          },
+          {
+            "german": "Straßenbahn",
+            "arabic": "ترام"
+          },
+          {
+            "german": "Suppe",
+            "arabic": "شوربة / حساء"
+          },
+          {
+            "german": "Süßigkeit",
+            "arabic": "حلويات"
+          },
+          {
+            "german": "Tablette",
+            "arabic": "قرص دواء"
+          },
+          {
+            "german": "Tasche",
+            "arabic": "حقيبة / جيب"
+          },
+          {
+            "german": "Tasse",
+            "arabic": "فنجان"
+          },
+          {
+            "german": "Taxifahrt",
+            "arabic": "رحلة بالتاكسي"
+          },
+          {
+            "german": "Teilnahme",
+            "arabic": "مشاركة"
+          },
+          {
+            "german": "Temperatur",
+            "arabic": "درجة الحرارة"
+          },
+          {
+            "german": "Terrasse",
+            "arabic": "تراس / شرفة أرضية واسعة"
+          },
+          {
+            "german": "Theaterkarte",
+            "arabic": "تذكرة مسرح"
+          },
+          {
+            "german": "Tomate",
+            "arabic": "طماطم"
+          },
+          {
+            "german": "Torte",
+            "arabic": "تورتة"
+          },
+          {
+            "german": "Tour",
+            "arabic": "جولة / رحلة قيادة"
+          },
+          {
+            "german": "Treppe",
+            "arabic": "سلم / درج"
+          },
+          {
+            "german": "Tür",
+            "arabic": "باب"
+          },
+          {
+            "german": "Tüte",
+            "arabic": "كيس بلاستيك أو ورقي"
+          },
+          {
+            "german": "U-Bahn",
+            "arabic": "مترو الأنفاق"
+          },
+          {
+            "german": "Uhr",
+            "arabic": "الساعة"
+          },
+          {
+            "german": "Universität",
+            "arabic": "الجامعة"
+          },
+          {
+            "german": "Unterkunft",
+            "arabic": "محل إقامة / سكن"
+          },
+          {
+            "german": "Woche",
+            "arabic": "أسبوع"
+          },
+          {
+            "german": "Wohnung",
+            "arabic": "شقة"
+          }
+        ],
+        "verben": [
+          {
+            "german": "nehmen",
+            "arabic": "يأخذ"
+          },
+          {
+            "german": "nennen",
+            "arabic": "يسمي / يذكر اسم"
+          },
+          {
+            "german": "öffnen",
+            "arabic": "يفتح"
+          },
+          {
+            "german": "organisieren",
+            "arabic": "ينظم"
+          },
+          {
+            "german": "passen",
+            "arabic": "يناسب / يلائم"
+          },
+          {
+            "german": "passieren",
+            "arabic": "يحدث"
+          },
+          {
+            "german": "picknicken",
+            "arabic": "يقوم بنزهة خلوية"
+          },
+          {
+            "german": "planen",
+            "arabic": "يخطط"
+          },
+          {
+            "german": "putzen",
+            "arabic": "ينظف"
+          },
+          {
+            "german": "rauchen",
+            "arabic": "يدخن"
+          },
+          {
+            "german": "rechnen",
+            "arabic": "يحسب / يقوم بعملية حسابية"
+          },
+          {
+            "german": "regnen",
+            "arabic": "تمطر"
+          },
+          {
+            "german": "reisen",
+            "arabic": "يسافر"
+          },
+          {
+            "german": "renovieren",
+            "arabic": "يجدد (بناء أو ديكور)"
+          },
+          {
+            "german": "reparieren",
+            "arabic": "يصلح (أجهزة أو أعطال)"
+          },
+          {
+            "german": "reservieren",
+            "arabic": "يحجز"
+          },
+          {
+            "german": "riechen",
+            "arabic": "يشم / تخرج منه رائحة"
+          },
+          {
+            "german": "rufen",
+            "arabic": "ينادي / يتصل بـ"
+          },
+          {
+            "german": "sagen",
+            "arabic": "يقول"
+          },
+          {
+            "german": "sammeln",
+            "arabic": "يجمع"
+          },
+          {
+            "german": "scheinen",
+            "arabic": "تشرق (الشمس) / يبدو"
+          },
+          {
+            "german": "schenken",
+            "arabic": "يهدي / يعطي هدية"
+          },
+          {
+            "german": "schicken",
+            "arabic": "يرسل"
+          },
+          {
+            "german": "schlafen",
+            "arabic": "ينام"
+          },
+          {
+            "german": "schließen",
+            "arabic": "يغلق"
+          },
+          {
+            "german": "schmecken",
+            "arabic": "يتذوق / يعجب طعمه"
+          },
+          {
+            "german": "schneiden",
+            "arabic": "يقص / يقطع"
+          },
+          {
+            "german": "schneien",
+            "arabic": "تثلج (تمطر ثلجاً)"
+          },
+          {
+            "german": "schreiben",
+            "arabic": "يكتب"
+          },
+          {
+            "german": "schwimmen",
+            "arabic": "يسبح"
+          },
+          {
+            "german": "sehen",
+            "arabic": "يرى"
+          },
+          {
+            "german": "sein",
+            "arabic": "يكون"
+          },
+          {
+            "german": "singen",
+            "arabic": "يغني"
+          },
+          {
+            "german": "sitzen",
+            "arabic": "يجلس"
+          },
+          {
+            "german": "sollen",
+            "arabic": "ينبغي / يجب (نصيحة أو تكليف)"
+          },
+          {
+            "german": "spazieren gehen",
+            "arabic": "يتنزه مشياً"
+          },
+          {
+            "german": "speichern",
+            "arabic": "يحفظ (بيانات أو ملفات)"
+          },
+          {
+            "german": "spielen",
+            "arabic": "يلعب"
+          },
+          {
+            "german": "sprechen",
+            "arabic": "يتحدث"
+          },
+          {
+            "german": "spülen",
+            "arabic": "يغسل الأطباق / يشطف"
+          },
+          {
+            "german": "stattfinden",
+            "arabic": "يقام / يحدث (للفعاليات)"
+          },
+          {
+            "german": "stecken",
+            "arabic": "يضع بالداخل / يتواجد في"
+          },
+          {
+            "german": "stehen",
+            "arabic": "يقف / يناسب في الشكل أو الهيئة"
+          },
+          {
+            "german": "stellen",
+            "arabic": "يضع رأسياً / يوقف"
+          },
+          {
+            "german": "sterben",
+            "arabic": "يموت"
+          },
+          {
+            "german": "stimmen",
+            "arabic": "يكون صحيحاً"
+          },
+          {
+            "german": "stören",
+            "arabic": "يزعج / يقاطع"
+          },
+          {
+            "german": "studieren",
+            "arabic": "يدرس بالجامعة"
+          },
+          {
+            "german": "suchen",
+            "arabic": "يبحث عن"
+          },
+          {
+            "german": "tanken",
+            "arabic": "يمون سيارة بالوقود"
+          },
+          {
+            "german": "tanzen",
+            "arabic": "يرقص"
+          },
+          {
+            "german": "tauschen",
+            "arabic": "يبادل / يستبدل شيئاً"
+          },
+          {
+            "german": "telefonieren",
+            "arabic": "يتحدث هاتفياً"
+          },
+          {
+            "german": "tragen",
+            "arabic": "يرتدي / يحمل"
+          },
+          {
+            "german": "treffen",
+            "arabic": "يقابل"
+          },
+          {
+            "german": "trinken",
+            "arabic": "يشرب"
+          },
+          {
+            "german": "tun",
+            "arabic": "يفعل / يقوم بعمل"
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "nah",
+            "arabic": "قريب"
+          },
+          {
+            "german": "nass",
+            "arabic": "مبتل"
+          },
+          {
+            "german": "natürlich",
+            "arabic": "بالطبع / طبيعي"
+          },
+          {
+            "german": "neben",
+            "arabic": "بجانب / بجوار"
+          },
+          {
+            "german": "nein",
+            "arabic": "لا"
+          },
+          {
+            "german": "nett",
+            "arabic": "لطيف / رقيق"
+          },
+          {
+            "german": "neu",
+            "arabic": "جديد"
+          },
+          {
+            "german": "nicht",
+            "arabic": "ليس / أداة نفي"
+          },
+          {
+            "german": "nichts",
+            "arabic": "لا شيء"
+          },
+          {
+            "german": "nie",
+            "arabic": "أبداً"
+          },
+          {
+            "german": "niemand",
+            "arabic": "لا أحد"
+          },
+          {
+            "german": "noch",
+            "arabic": "ما زال / أيضاً"
+          },
+          {
+            "german": "normal",
+            "arabic": "طبيعي / عادي"
+          },
+          {
+            "german": "nur",
+            "arabic": "فقط"
+          },
+          {
+            "german": "oben",
+            "arabic": "في الأعلى / فوق"
+          },
+          {
+            "german": "oder",
+            "arabic": "أو"
+          },
+          {
+            "german": "offen",
+            "arabic": "مفتوح"
+          },
+          {
+            "german": "oft",
+            "arabic": "غالباً"
+          },
+          {
+            "german": "ohne",
+            "arabic": "بدون"
+          },
+          {
+            "german": "perfekt",
+            "arabic": "مثالي / ممتاز"
+          },
+          {
+            "german": "praktisch",
+            "arabic": "عملي"
+          },
+          {
+            "german": "pünktlich",
+            "arabic": "في الموعد تماماً"
+          },
+          {
+            "german": "raus",
+            "arabic": "إلى الخارج"
+          },
+          {
+            "german": "rechts",
+            "arabic": "يميناً"
+          },
+          {
+            "german": "regelmäßig",
+            "arabic": "بانتظام"
+          },
+          {
+            "german": "reich",
+            "arabic": "غني"
+          },
+          {
+            "german": "rein",
+            "arabic": "نظيف / نقي / إلى الداخل"
+          },
+          {
+            "german": "richtig",
+            "arabic": "صحيح"
+          },
+          {
+            "german": "romantisch",
+            "arabic": "رومانسي"
+          },
+          {
+            "german": "rund",
+            "arabic": "مستدير / حوالي"
+          },
+          {
+            "german": "sauber",
+            "arabic": "نظيف"
+          },
+          {
+            "german": "sauer",
+            "arabic": "حامض / غاضب"
+          },
+          {
+            "german": "schade",
+            "arabic": "خسارة / للأسف"
+          },
+          {
+            "german": "scharf",
+            "arabic": "حار (طعم) / حاد"
+          },
+          {
+            "german": "scheinbar",
+            "arabic": "ظاهرياً"
+          },
+          {
+            "german": "schlecht",
+            "arabic": "سيء"
+          },
+          {
+            "german": "schnell",
+            "arabic": "سريع"
+          },
+          {
+            "german": "schon",
+            "arabic": "بالفعل"
+          },
+          {
+            "german": "schön",
+            "arabic": "جميل"
+          },
+          {
+            "german": "schrecklich",
+            "arabic": "فظيع / مروع"
+          },
+          {
+            "german": "schwer",
+            "arabic": "ثقيل / صعب"
+          },
+          {
+            "german": "schwierig",
+            "arabic": "صعب"
+          },
+          {
+            "german": "selten",
+            "arabic": "نادراً"
+          },
+          {
+            "german": "sicher",
+            "arabic": "آمن / متأكد"
+          },
+          {
+            "german": "so",
+            "arabic": "هكذا"
+          },
+          {
+            "german": "sofort",
+            "arabic": "فوراً"
+          },
+          {
+            "german": "spät",
+            "arabic": "متأخر"
+          },
+          {
+            "german": "spannend",
+            "arabic": "مثير / مشوق"
+          },
+          {
+            "german": "stark",
+            "arabic": "قوي"
+          },
+          {
+            "german": "toll",
+            "arabic": "رائع"
+          },
+          {
+            "german": "traurig",
+            "arabic": "حزين"
+          },
+          {
+            "german": "typisch",
+            "arabic": "نموذجي / تقليدي"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "title": "Lektion 5",
+      "categories": {
+        "der": [],
+        "das": [],
+        "die": [
+          {
+            "german": "Aktivität",
+            "arabic": "نشاط"
+          },
+          {
+            "german": "Autobahn",
+            "arabic": "الطريق السريع"
+          },
+          {
+            "german": "Ampel",
+            "arabic": "إشارة مرور"
+          },
+          {
+            "german": "Autovermietung",
+            "arabic": "تأجير السيارات"
+          },
+          {
+            "german": "Anfrage",
+            "arabic": "إستفسار"
+          },
+          {
+            "german": "Anweisung",
+            "arabic": "إرشاد"
+          },
+          {
+            "german": "Ankunft",
+            "arabic": "وصول"
+          },
+          {
+            "german": "Anzeige",
+            "arabic": "إعلان"
+          },
+          {
+            "german": "Anmeldung",
+            "arabic": "التسجيل"
+          },
+          {
+            "german": "Apotheke",
+            "arabic": "صيدلية"
+          },
+          {
+            "german": "Anrede",
+            "arabic": "مقدمة الخطاب"
+          },
+          {
+            "german": "Arbeiten",
+            "arabic": "العمل"
+          },
+          {
+            "german": "Anreise",
+            "arabic": "قيام برحلة إلي"
+          },
+          {
+            "german": "Arbeitszeit",
+            "arabic": "أوقات العمل"
+          },
+          {
+            "german": "Ansage",
+            "arabic": "إذاعة"
+          },
+          {
+            "german": "Architektin",
+            "arabic": "مهندسة معمارية"
+          },
+          {
+            "german": "Antwort",
+            "arabic": "إجابة / رد"
+          },
+          {
+            "german": "Architektur",
+            "arabic": "فن العمارة"
+          }
+        ],
+        "verben": [
+          {
+            "german": "abfahren",
+            "arabic": "يرحل"
+          },
+          {
+            "german": "backen",
+            "arabic": "يخبز"
+          },
+          {
+            "german": "abfliegen",
+            "arabic": "تقلع الطائرة"
+          },
+          {
+            "german": "baden",
+            "arabic": "يستحم"
+          },
+          {
+            "german": "abgeben",
+            "arabic": "يعطي / يسلم"
+          },
+          {
+            "german": "besuchen",
+            "arabic": "يزور"
+          },
+          {
+            "german": "abholen",
+            "arabic": "يحضر"
+          },
+          {
+            "german": "bezahlen",
+            "arabic": "يدفع"
+          },
+          {
+            "german": "absagen",
+            "arabic": "يرفض الدعوة"
+          },
+          {
+            "german": "begrüßen",
+            "arabic": "يلقي التحية"
+          },
+          {
+            "german": "arbeiten",
+            "arabic": "يعمل"
+          },
+          {
+            "german": "bekommen",
+            "arabic": "يحصل على"
+          },
+          {
+            "german": "anbieten",
+            "arabic": "يعرض / يقدم"
+          },
+          {
+            "german": "beantworten",
+            "arabic": "يجاوب"
+          },
+          {
+            "german": "ändern",
+            "arabic": "يغير"
+          },
+          {
+            "german": "bedeuten",
+            "arabic": "يعني"
+          },
+          {
+            "german": "anfangen",
+            "arabic": "يبدأ"
+          },
+          {
+            "german": "beginnen",
+            "arabic": "يبدأ"
+          },
+          {
+            "german": "ankommen",
+            "arabic": "يصل"
+          },
+          {
+            "german": "beschreiben",
+            "arabic": "يصف"
+          },
+          {
+            "german": "ankreuzen",
+            "arabic": "يضع علامة"
+          },
+          {
+            "german": "besichtigen",
+            "arabic": "يزور معالم"
+          },
+          {
+            "german": "anmachen",
+            "arabic": "يشغل النور"
+          },
+          {
+            "german": "bestehen",
+            "arabic": "يجتاز الامتحان"
+          },
+          {
+            "german": "anprobieren",
+            "arabic": "يقيس / يجرب"
+          },
+          {
+            "german": "buchen",
+            "arabic": "يحجز"
+          },
+          {
+            "german": "anrufen",
+            "arabic": "يتصل تلفونياً"
+          },
+          {
+            "german": "buchstabieren",
+            "arabic": "يتهجى"
+          },
+          {
+            "german": "antworten",
+            "arabic": "يجيب"
+          },
+          {
+            "german": "bitten",
+            "arabic": "يرجو"
+          },
+          {
+            "german": "anziehen",
+            "arabic": "يرتدي"
+          },
+          {
+            "german": "bleiben",
+            "arabic": "يبقى"
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "lang",
+            "arabic": "طويل"
+          },
+          {
+            "german": "langsam",
+            "arabic": "بطيء"
+          },
+          {
+            "german": "langweilig",
+            "arabic": "ممل"
+          },
+          {
+            "german": "laut",
+            "arabic": "صوت عالي"
+          },
+          {
+            "german": "leider",
+            "arabic": "للأسف"
+          },
+          {
+            "german": "liebling",
+            "arabic": "مفضل"
+          },
+          {
+            "german": "links",
+            "arabic": "شمال"
+          },
+          {
+            "german": "lustig",
+            "arabic": "مضحك"
+          },
+          {
+            "german": "manche",
+            "arabic": "بعض"
+          },
+          {
+            "german": "manchmal",
+            "arabic": "أحياناً"
+          },
+          {
+            "german": "möglich",
+            "arabic": "ممكن"
+          },
+          {
+            "german": "müde",
+            "arabic": "مرهق"
+          },
+          {
+            "german": "nächste",
+            "arabic": "التالي"
+          },
+          {
+            "german": "nah",
+            "arabic": "قريب"
+          },
+          {
+            "german": "natürlich",
+            "arabic": "بالطبع"
+          },
+          {
+            "german": "neu",
+            "arabic": "جديد"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "title": "Lektion 6",
+      "categories": {
+        "der": [
+          {
+            "german": "Rock",
+            "arabic": "تنورة / حتى?"
+          },
+          {
+            "german": "Rucksack",
+            "arabic": "حقيبة الظهر"
+          },
+          {
+            "german": "Rücken",
+            "arabic": "ظهر"
+          },
+          {
+            "german": "Rückenschmerzen",
+            "arabic": "ألم الظهر"
+          },
+          {
+            "german": "Rundgang",
+            "arabic": "جولة"
+          },
+          {
+            "german": "Sack",
+            "arabic": "كيس"
+          },
+          {
+            "german": "Saft",
+            "arabic": "عصير"
+          },
+          {
+            "german": "Salat",
+            "arabic": "سلطة"
+          },
+          {
+            "german": "Salon",
+            "arabic": "صالون"
+          },
+          {
+            "german": "Satz",
+            "arabic": "جملة"
+          },
+          {
+            "german": "Schäfer",
+            "arabic": "راعي"
+          },
+          {
+            "german": "Schalter",
+            "arabic": "شباك تذاكر"
+          },
+          {
+            "german": "Schauspieler",
+            "arabic": "ممثل"
+          },
+          {
+            "german": "Schirm",
+            "arabic": "مظلة / شمسية"
+          },
+          {
+            "german": "Schlosspark",
+            "arabic": "حديقة القصر"
+          },
+          {
+            "german": "Schluss",
+            "arabic": "خاتم / نهاية"
+          },
+          {
+            "german": "Schlüssel",
+            "arabic": "مفتاح"
+          },
+          {
+            "german": "Schmerz",
+            "arabic": "ألم"
+          },
+          {
+            "german": "Schnee",
+            "arabic": "ثلج"
+          },
+          {
+            "german": "Schrank",
+            "arabic": "خزانة"
+          },
+          {
+            "german": "Schuh",
+            "arabic": "حذاء"
+          },
+          {
+            "german": "Schüler",
+            "arabic": "تلميذ"
+          },
+          {
+            "german": "See",
+            "arabic": "بحيرة"
+          },
+          {
+            "german": "Service",
+            "arabic": "خدمة"
+          },
+          {
+            "german": "Ski",
+            "arabic": "تزلج / سكي"
+          },
+          {
+            "german": "Skianzug",
+            "arabic": "بدلة التزلج"
+          },
+          {
+            "german": "Skifahrer",
+            "arabic": "متزلج"
+          },
+          {
+            "german": "Sohn",
+            "arabic": "ابن"
+          },
+          {
+            "german": "Sonnenschein",
+            "arabic": "أشعة الشمس"
+          },
+          {
+            "german": "Spaziergang",
+            "arabic": "نزهة"
+          },
+          {
+            "german": "Sport",
+            "arabic": "رياضة"
+          },
+          {
+            "german": "Stift",
+            "arabic": "قلم"
+          }
+        ],
+        "das": [
+          {
+            "german": "Papier",
+            "arabic": "ورقة"
+          },
+          {
+            "german": "Pfund",
+            "arabic": "رطل"
+          },
+          {
+            "german": "Picknick",
+            "arabic": "نزهة"
+          },
+          {
+            "german": "Plakat",
+            "arabic": "ملصق"
+          },
+          {
+            "german": "Praktikum",
+            "arabic": "تدريب عملي"
+          },
+          {
+            "german": "Problem",
+            "arabic": "مشكلة"
+          },
+          {
+            "german": "Programm",
+            "arabic": "برنامج"
+          },
+          {
+            "german": "Quellwasser",
+            "arabic": "مياه معدنية"
+          },
+          {
+            "german": "Radio",
+            "arabic": "راديو"
+          },
+          {
+            "german": "Rathaus",
+            "arabic": "مبنى البلدية"
+          },
+          {
+            "german": "Reisebüro",
+            "arabic": "مكتب رحلات"
+          },
+          {
+            "german": "Rezept",
+            "arabic": "وصفة طعام/طبية"
+          },
+          {
+            "german": "Restaurant",
+            "arabic": "مطعم"
+          },
+          {
+            "german": "Reiseziele",
+            "arabic": "مقصد سياحي"
+          },
+          {
+            "german": "Schloss",
+            "arabic": "قصر/قفل"
+          },
+          {
+            "german": "Schiff",
+            "arabic": "سفينة"
+          },
+          {
+            "german": "Schild",
+            "arabic": "لافتة"
+          },
+          {
+            "german": "Sofa",
+            "arabic": "أريكة"
+          },
+          {
+            "german": "Spiel",
+            "arabic": "لعبة"
+          },
+          {
+            "german": "Stadion",
+            "arabic": "استاد"
+          }
+        ],
+        "die": [
+          {
+            "german": "Medizin",
+            "arabic": "الطب"
+          },
+          {
+            "german": "Meinung",
+            "arabic": "رأي"
+          },
+          {
+            "german": "Menge",
+            "arabic": "كمية"
+          },
+          {
+            "german": "Mensa",
+            "arabic": "مطعم الجامعة"
+          },
+          {
+            "german": "Menschheit",
+            "arabic": "الإنسانية"
+          },
+          {
+            "german": "Miete",
+            "arabic": "إيجار"
+          },
+          {
+            "german": "Milch",
+            "arabic": "لبن"
+          },
+          {
+            "german": "Minute",
+            "arabic": "دقيقة"
+          },
+          {
+            "german": "Mittagspause",
+            "arabic": "فسحة الغداء"
+          },
+          {
+            "german": "Mitte",
+            "arabic": "منتصف"
+          },
+          {
+            "german": "Modenschau",
+            "arabic": "عرض أزياء"
+          },
+          {
+            "german": "Monatsmiete",
+            "arabic": "إيجار شهري"
+          },
+          {
+            "german": "Musik",
+            "arabic": "موسيقى"
+          },
+          {
+            "german": "Mutter",
+            "arabic": "أم"
+          },
+          {
+            "german": "Nachricht",
+            "arabic": "رسالة/خبر"
+          },
+          {
+            "german": "Nacht",
+            "arabic": "ليل"
+          },
+          {
+            "german": "Nähe",
+            "arabic": "قرب"
+          },
+          {
+            "german": "Nase",
+            "arabic": "أنف"
+          },
+          {
+            "german": "Natur",
+            "arabic": "طبيعة"
+          },
+          {
+            "german": "Nebenkosten",
+            "arabic": "مصاريف جانبية"
+          },
+          {
+            "german": "Nummer",
+            "arabic": "رقم"
+          }
+        ],
+        "verben": [
+          {
+            "german": "schicken",
+            "arabic": "يرسل"
+          },
+          {
+            "german": "schlafen",
+            "arabic": "ينام"
+          },
+          {
+            "german": "schließen",
+            "arabic": "يغلق"
+          },
+          {
+            "german": "schmecken",
+            "arabic": "يتذوق"
+          },
+          {
+            "german": "schneiden",
+            "arabic": "يقطع"
+          },
+          {
+            "german": "schneien",
+            "arabic": "يتثلج"
+          },
+          {
+            "german": "schreiben",
+            "arabic": "يكتب"
+          },
+          {
+            "german": "schwimmen",
+            "arabic": "يسبح"
+          },
+          {
+            "german": "sehen",
+            "arabic": "يرى"
+          },
+          {
+            "german": "singen",
+            "arabic": "يغني"
+          },
+          {
+            "german": "sinken",
+            "arabic": "ينخفض"
+          },
+          {
+            "german": "sitzen",
+            "arabic": "يجلس"
+          },
+          {
+            "german": "spielen",
+            "arabic": "يلعب"
+          },
+          {
+            "german": "sprechen",
+            "arabic": "يتكلم"
+          },
+          {
+            "german": "stehen",
+            "arabic": "يقف/يوجد"
+          },
+          {
+            "german": "steigen",
+            "arabic": "يرتفع"
+          },
+          {
+            "german": "studieren",
+            "arabic": "يدرس"
+          },
+          {
+            "german": "suchen",
+            "arabic": "يبحث"
+          },
+          {
+            "german": "surfen",
+            "arabic": "يتصفح/يتزلج على الموج"
+          },
+          {
+            "german": "tanzen",
+            "arabic": "يرقص"
+          },
+          {
+            "german": "telefonieren",
+            "arabic": "يتصل هاتفياً"
+          },
+          {
+            "german": "trainieren",
+            "arabic": "يتدرب"
+          },
+          {
+            "german": "träumen",
+            "arabic": "يحلم"
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "nie",
+            "arabic": "أبداً"
+          },
+          {
+            "german": "noch",
+            "arabic": "مازال/بعد"
+          },
+          {
+            "german": "noch einmal",
+            "arabic": "مرة أخرى"
+          },
+          {
+            "german": "nun",
+            "arabic": "الآن"
+          },
+          {
+            "german": "nur",
+            "arabic": "فقط"
+          },
+          {
+            "german": "oben",
+            "arabic": "في الأعلى"
+          },
+          {
+            "german": "oft",
+            "arabic": "غالباً"
+          },
+          {
+            "german": "ohne",
+            "arabic": "بدون"
+          },
+          {
+            "german": "passend",
+            "arabic": "مناسب"
+          },
+          {
+            "german": "preiswert",
+            "arabic": "سعر مناسب"
+          },
+          {
+            "german": "pünktlich",
+            "arabic": "في الموعد"
+          },
+          {
+            "german": "rechts",
+            "arabic": "يميناً"
+          },
+          {
+            "german": "regelmäßig",
+            "arabic": "بانتظام"
+          },
+          {
+            "german": "ruhig",
+            "arabic": "هادئ"
+          },
+          {
+            "german": "schade",
+            "arabic": "خسارة"
+          },
+          {
+            "german": "schlimm",
+            "arabic": "سيء"
+          },
+          {
+            "german": "schmal",
+            "arabic": "ضيق"
+          },
+          {
+            "german": "schmutzig",
+            "arabic": "متسخ"
+          },
+          {
+            "german": "schnell",
+            "arabic": "سريع"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "title": "Lektion 7",
+      "categories": {
+        "der": [
+          {
+            "german": "Stress",
+            "arabic": "إجهاد"
+          },
+          {
+            "german": "Stresstag",
+            "arabic": "يوم مشدود بالعمل"
+          },
+          {
+            "german": "Strand",
+            "arabic": "الشاطئ"
+          },
+          {
+            "german": "Student",
+            "arabic": "طالب"
+          },
+          {
+            "german": "Stuhl",
+            "arabic": "الكرسي"
+          },
+          {
+            "german": "Süden",
+            "arabic": "الجنوب"
+          },
+          {
+            "german": "Superjob",
+            "arabic": "وظيفة ممتازة"
+          },
+          {
+            "german": "Supermarket",
+            "arabic": "السوبر ماركت"
+          },
+          {
+            "german": "Tagesablauf",
+            "arabic": "الروتين اليومي"
+          },
+          {
+            "german": "Techniker",
+            "arabic": "فني"
+          },
+          {
+            "german": "Tee",
+            "arabic": "الشاي"
+          },
+          {
+            "german": "Teil",
+            "arabic": "جزء"
+          },
+          {
+            "german": "Terror",
+            "arabic": "رعب / إرهاب"
+          },
+          {
+            "german": "Text",
+            "arabic": "نص"
+          },
+          {
+            "german": "Teller",
+            "arabic": "طبق"
+          },
+          {
+            "german": "Termin",
+            "arabic": "موعد"
+          },
+          {
+            "german": "Tierarzt",
+            "arabic": "طبيب بيطري"
+          },
+          {
+            "german": "Terminkalender",
+            "arabic": "أجندة مواعيد"
+          },
+          {
+            "german": "Tipp",
+            "arabic": "نصيحة"
+          },
+          {
+            "german": "Tisch",
+            "arabic": "طاولة"
+          },
+          {
+            "german": "Titel",
+            "arabic": "عنوان"
+          },
+          {
+            "german": "Tourist",
+            "arabic": "سائح"
+          },
+          {
+            "german": "Traum",
+            "arabic": "حلم"
+          },
+          {
+            "german": "Traumjob",
+            "arabic": "الوظيفة الحلم"
+          },
+          {
+            "german": "Treffpunkt",
+            "arabic": "مكان التجمع"
+          },
+          {
+            "german": "Trick",
+            "arabic": "خدعة"
+          },
+          {
+            "german": "Turm",
+            "arabic": "برج"
+          },
+          {
+            "german": "U-Bahnhof",
+            "arabic": "محطة مترو"
+          },
+          {
+            "german": "Unterricht",
+            "arabic": "حصة مدرسية"
+          },
+          {
+            "german": "Urlaub",
+            "arabic": "إجازة"
+          }
+        ],
+        "das": [
+          {
+            "german": "Schwimmbad",
+            "arabic": "حمام السباحة"
+          },
+          {
+            "german": "Schwimmen",
+            "arabic": "السباحة"
+          },
+          {
+            "german": "Schulfest",
+            "arabic": "احتفال مدرسي"
+          },
+          {
+            "german": "Semester",
+            "arabic": "الترم"
+          },
+          {
+            "german": "Seminar",
+            "arabic": "الندوة"
+          },
+          {
+            "german": "Service",
+            "arabic": "خدمة"
+          },
+          {
+            "german": "Silvester",
+            "arabic": "ليلة رأس السنة"
+          },
+          {
+            "german": "Sofa",
+            "arabic": "أريكة"
+          },
+          {
+            "german": "Sommerfest",
+            "arabic": "حفلة صيفية"
+          },
+          {
+            "german": "Sonderangebot",
+            "arabic": "عرض خاص"
+          },
+          {
+            "german": "Spiel",
+            "arabic": "لعبة"
+          },
+          {
+            "german": "Sportstudio",
+            "arabic": "صالة ألعاب رياضية"
+          },
+          {
+            "german": "Stadtzentrum",
+            "arabic": "وسط البلد"
+          },
+          {
+            "german": "Steak",
+            "arabic": "شريحة لحم"
+          },
+          {
+            "german": "Stück",
+            "arabic": "قطعة"
+          },
+          {
+            "german": "Studio",
+            "arabic": "استوديو"
+          },
+          {
+            "german": "Studium",
+            "arabic": "دراسة جامعية"
+          },
+          {
+            "german": "Taxi",
+            "arabic": "تاكسي"
+          },
+          {
+            "german": "Telefon",
+            "arabic": "هاتف"
+          },
+          {
+            "german": "Telefongespräch",
+            "arabic": "مكالمة هاتفية"
+          },
+          {
+            "german": "Theater",
+            "arabic": "مسرح"
+          },
+          {
+            "german": "Thema",
+            "arabic": "موضوع"
+          },
+          {
+            "german": "Ticket",
+            "arabic": "تذكرة"
+          },
+          {
+            "german": "Training",
+            "arabic": "تدريب"
+          },
+          {
+            "german": "T-Shirt",
+            "arabic": "تيشيرت"
+          },
+          {
+            "german": "Untergeschoss",
+            "arabic": "دور سفلي"
+          }
+        ],
+        "die": [
+          {
+            "german": "Rechnung",
+            "arabic": "فاتورة"
+          },
+          {
+            "german": "Regenkleidung",
+            "arabic": "ملابس المطر"
+          },
+          {
+            "german": "Regel",
+            "arabic": "قاعدة"
+          },
+          {
+            "german": "Reise",
+            "arabic": "رحلة"
+          },
+          {
+            "german": "Reisegruppe",
+            "arabic": "مجموعة سياحية"
+          },
+          {
+            "german": "Reitstunde",
+            "arabic": "حصة ركوب خيل"
+          },
+          {
+            "german": "Reittherapie",
+            "arabic": "علاج بركوب الخيل"
+          },
+          {
+            "german": "Reparatur",
+            "arabic": "إصلاح"
+          },
+          {
+            "german": "Rezeption",
+            "arabic": "استقبال"
+          },
+          {
+            "german": "Rolle",
+            "arabic": "دور"
+          },
+          {
+            "german": "Rückenmassage",
+            "arabic": "تدليك الظهر"
+          },
+          {
+            "german": "Sahne",
+            "arabic": "قشدة"
+          },
+          {
+            "german": "Sandale",
+            "arabic": "صندل"
+          },
+          {
+            "german": "Sauna",
+            "arabic": "ساونا"
+          },
+          {
+            "german": "Schauspielerin",
+            "arabic": "ممثلة"
+          },
+          {
+            "german": "Scheibe",
+            "arabic": "شريحة"
+          },
+          {
+            "german": "Schlafstörung",
+            "arabic": "اضطراب النوم"
+          },
+          {
+            "german": "Schnelligkeit",
+            "arabic": "السرعة"
+          },
+          {
+            "german": "Schokolade",
+            "arabic": "شوكولاتة"
+          },
+          {
+            "german": "Schule",
+            "arabic": "المدرسة"
+          },
+          {
+            "german": "Sehenswürdigkeit",
+            "arabic": "معلم سياحي"
+          },
+          {
+            "german": "Seite",
+            "arabic": "صفحة"
+          },
+          {
+            "german": "Sicherheit",
+            "arabic": "أمان"
+          },
+          {
+            "german": "Socke",
+            "arabic": "جورب"
+          },
+          {
+            "german": "Sonne",
+            "arabic": "شمس"
+          },
+          {
+            "german": "Sonnenbrille",
+            "arabic": "نظارة شمسية"
+          },
+          {
+            "german": "Speise",
+            "arabic": "وجبة"
+          },
+          {
+            "german": "Speisekarte",
+            "arabic": "قائمة طعام"
+          },
+          {
+            "german": "Sporttasche",
+            "arabic": "شنطة رياضية"
+          },
+          {
+            "german": "Sprache",
+            "arabic": "لغة"
+          },
+          {
+            "german": "Stadt",
+            "arabic": "مدينة"
+          },
+          {
+            "german": "Stadtführung",
+            "arabic": "جولة المدينة"
+          },
+          {
+            "german": "Stadtrundfahrt",
+            "arabic": "جولة سياحية"
+          },
+          {
+            "german": "Station",
+            "arabic": "محطة"
+          },
+          {
+            "german": "Stelle",
+            "arabic": "مكان/وظيفة"
+          },
+          {
+            "german": "Straße",
+            "arabic": "شارع"
+          },
+          {
+            "german": "Straßenbahn",
+            "arabic": "ترام"
+          },
+          {
+            "german": "Stunde",
+            "arabic": "ساعة"
+          },
+          {
+            "german": "Suppe",
+            "arabic": "شوربة"
+          }
+        ],
+        "verben": [
+          {
+            "german": "treffen",
+            "arabic": "يقابل"
+          },
+          {
+            "german": "trinken",
+            "arabic": "يشرب"
+          },
+          {
+            "german": "tun",
+            "arabic": "يفعل"
+          },
+          {
+            "german": "üben",
+            "arabic": "يتدرب"
+          },
+          {
+            "german": "übernachten",
+            "arabic": "يمكث/يقضي الليل"
+          },
+          {
+            "german": "unterschreiben",
+            "arabic": "يوقع"
+          },
+          {
+            "german": "unterrichten",
+            "arabic": "يدرس"
+          },
+          {
+            "german": "untersuchen",
+            "arabic": "يفحص"
+          },
+          {
+            "german": "verabreden",
+            "arabic": "يتفق"
+          },
+          {
+            "german": "verabschieden",
+            "arabic": "يودع"
+          },
+          {
+            "german": "verbessern",
+            "arabic": "يحسن"
+          },
+          {
+            "german": "vorbeikommen",
+            "arabic": "يمر/يأتي لزيارة"
+          },
+          {
+            "german": "verbinden",
+            "arabic": "يربط"
+          },
+          {
+            "german": "verdienen",
+            "arabic": "يكسب"
+          },
+          {
+            "german": "vereinbaren",
+            "arabic": "يتفق"
+          },
+          {
+            "german": "vergessen",
+            "arabic": "ينسى"
+          },
+          {
+            "german": "vergleichen",
+            "arabic": "يقارن"
+          },
+          {
+            "german": "verkaufen",
+            "arabic": "يبيع"
+          },
+          {
+            "german": "verlieren",
+            "arabic": "يفقد"
+          },
+          {
+            "german": "vermieten",
+            "arabic": "يؤجر"
+          },
+          {
+            "german": "verschicken",
+            "arabic": "يرسل"
+          },
+          {
+            "german": "verschieben",
+            "arabic": "يؤجل"
+          },
+          {
+            "german": "verstehen",
+            "arabic": "يفهم"
+          },
+          {
+            "german": "versuchen",
+            "arabic": "يحاول"
+          },
+          {
+            "german": "vorstellen",
+            "arabic": "يقدم/يتخيل"
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "schon",
+            "arabic": "بالفعل"
+          },
+          {
+            "german": "schön",
+            "arabic": "جميل"
+          },
+          {
+            "german": "schwer",
+            "arabic": "صعب"
+          },
+          {
+            "german": "selbst",
+            "arabic": "بنفسه"
+          },
+          {
+            "german": "selbstständig",
+            "arabic": "مستقل"
+          },
+          {
+            "german": "sicher",
+            "arabic": "آمن/بالتأكيد"
+          },
+          {
+            "german": "sieh mal",
+            "arabic": "انظر"
+          },
+          {
+            "german": "sofort",
+            "arabic": "فوراً"
+          },
+          {
+            "german": "sogar",
+            "arabic": "حتى"
+          },
+          {
+            "german": "sonst",
+            "arabic": "غير ذلك"
+          },
+          {
+            "german": "später",
+            "arabic": "لاحقاً"
+          },
+          {
+            "german": "spät",
+            "arabic": "متأخر"
+          },
+          {
+            "german": "stark",
+            "arabic": "قوي"
+          },
+          {
+            "german": "stimmt",
+            "arabic": "صحيح"
+          },
+          {
+            "german": "sympathisch",
+            "arabic": "لطيف"
+          },
+          {
+            "german": "täglich",
+            "arabic": "يومي"
+          },
+          {
+            "german": "teuer",
+            "arabic": "غالي"
+          },
+          {
+            "german": "toll",
+            "arabic": "رائع"
+          },
+          {
+            "german": "tschüs",
+            "arabic": "مع السلامة"
+          },
+          {
+            "german": "tut mir leid",
+            "arabic": "يؤسفني"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "title": "Lektion 8",
+      "categories": {
+        "der": [
+          {
+            "german": "Vater",
+            "arabic": ""
+          },
+          {
+            "german": "Westen",
+            "arabic": ""
+          },
+          {
+            "german": "Verein",
+            "arabic": ""
+          },
+          {
+            "german": "Wind",
+            "arabic": ""
+          },
+          {
+            "german": "Wohnort",
+            "arabic": ""
+          },
+          {
+            "german": "Verkäufer",
+            "arabic": ""
+          },
+          {
+            "german": "Verkehrsschild",
+            "arabic": ""
+          },
+          {
+            "german": "Wohnraum",
+            "arabic": ""
+          },
+          {
+            "german": "Verleih",
+            "arabic": ""
+          },
+          {
+            "german": "Wunsch",
+            "arabic": ""
+          },
+          {
+            "german": "Verwandte",
+            "arabic": ""
+          },
+          {
+            "german": "Würfel",
+            "arabic": ""
+          },
+          {
+            "german": "Viertel",
+            "arabic": ""
+          },
+          {
+            "german": "Zahn",
+            "arabic": ""
+          },
+          {
+            "german": "Zahnschmerz",
+            "arabic": ""
+          },
+          {
+            "german": "Vorname",
+            "arabic": ""
+          },
+          {
+            "german": "Weg",
+            "arabic": ""
+          },
+          {
+            "german": "Zeitungsartikel",
+            "arabic": ""
+          },
+          {
+            "german": "Zettel",
+            "arabic": ""
+          },
+          {
+            "german": "Weltrekord",
+            "arabic": ""
+          }
+        ],
+        "das": [
+          {
+            "german": "Verkehrsmittel",
+            "arabic": ""
+          },
+          {
+            "german": "Wochenende",
+            "arabic": ""
+          },
+          {
+            "german": "Wohnzimmer",
+            "arabic": ""
+          },
+          {
+            "german": "Wartezimmer",
+            "arabic": ""
+          },
+          {
+            "german": "Wort",
+            "arabic": ""
+          },
+          {
+            "german": "Wörterbuch",
+            "arabic": ""
+          },
+          {
+            "german": "Waschbecken",
+            "arabic": ""
+          },
+          {
+            "german": "Wasser",
+            "arabic": ""
+          },
+          {
+            "german": "Würstchen",
+            "arabic": ""
+          },
+          {
+            "german": "Zentrum",
+            "arabic": ""
+          },
+          {
+            "german": "Wetter",
+            "arabic": ""
+          },
+          {
+            "german": "Zertifikat",
+            "arabic": ""
+          },
+          {
+            "german": "Ziel",
+            "arabic": ""
+          },
+          {
+            "german": "Wissen",
+            "arabic": ""
+          },
+          {
+            "german": "Wolle",
+            "arabic": ""
+          },
+          {
+            "german": "Wohnungsteil",
+            "arabic": ""
+          }
+        ],
+        "die": [
+          {
+            "german": "Tabelle",
+            "arabic": ""
+          },
+          {
+            "german": "Tablette",
+            "arabic": ""
+          },
+          {
+            "german": "Tafel",
+            "arabic": ""
+          },
+          {
+            "german": "Tagesschau",
+            "arabic": ""
+          },
+          {
+            "german": "Tageszeit",
+            "arabic": ""
+          },
+          {
+            "german": "Tankstelle",
+            "arabic": ""
+          },
+          {
+            "german": "Tante",
+            "arabic": ""
+          },
+          {
+            "german": "Tasche",
+            "arabic": ""
+          },
+          {
+            "german": "Telefonansage",
+            "arabic": ""
+          },
+          {
+            "german": "Telefonnummer",
+            "arabic": ""
+          },
+          {
+            "german": "Temperatur",
+            "arabic": ""
+          },
+          {
+            "german": "Terrasse",
+            "arabic": ""
+          },
+          {
+            "german": "Theaterkarte",
+            "arabic": ""
+          },
+          {
+            "german": "Therapie",
+            "arabic": ""
+          },
+          {
+            "german": "Tierärztin",
+            "arabic": ""
+          },
+          {
+            "german": "Tochter",
+            "arabic": ""
+          },
+          {
+            "german": "Toilette",
+            "arabic": ""
+          },
+          {
+            "german": "Tomate",
+            "arabic": ""
+          },
+          {
+            "german": "Tomatensoße",
+            "arabic": ""
+          },
+          {
+            "german": "Tour",
+            "arabic": ""
+          },
+          {
+            "german": "Touristeninformation",
+            "arabic": ""
+          },
+          {
+            "german": "Traube",
+            "arabic": ""
+          },
+          {
+            "german": "Treppe",
+            "arabic": ""
+          },
+          {
+            "german": "Tür",
+            "arabic": ""
+          },
+          {
+            "german": "U-Bahn",
+            "arabic": ""
+          },
+          {
+            "german": "Übernachtung",
+            "arabic": ""
+          },
+          {
+            "german": "Uhrzeit",
+            "arabic": ""
+          },
+          {
+            "german": "Universität",
+            "arabic": ""
+          },
+          {
+            "german": "Unterkunft",
+            "arabic": ""
+          },
+          {
+            "german": "Unterschrift",
+            "arabic": ""
+          },
+          {
+            "german": "Variante",
+            "arabic": ""
+          },
+          {
+            "german": "Verabredung",
+            "arabic": ""
+          },
+          {
+            "german": "Vereinbarung",
+            "arabic": ""
+          },
+          {
+            "german": "Verkäuferin",
+            "arabic": ""
+          },
+          {
+            "german": "Verspätung",
+            "arabic": ""
+          },
+          {
+            "german": "Vollpension",
+            "arabic": ""
+          },
+          {
+            "german": "Vorliebe",
+            "arabic": ""
+          },
+          {
+            "german": "Waschmaschine",
+            "arabic": ""
+          },
+          {
+            "german": "Welt",
+            "arabic": ""
+          },
+          {
+            "german": "Wichtigkeit",
+            "arabic": ""
+          },
+          {
+            "german": "Wirtschaft",
+            "arabic": ""
+          },
+          {
+            "german": "Woche",
+            "arabic": ""
+          },
+          {
+            "german": "Wohngemeinschaft",
+            "arabic": ""
+          }
+        ],
+        "verben": [
+          {
+            "german": "wählen",
+            "arabic": ""
+          },
+          {
+            "german": "wandern",
+            "arabic": ""
+          },
+          {
+            "german": "warten",
+            "arabic": ""
+          },
+          {
+            "german": "waschen",
+            "arabic": ""
+          },
+          {
+            "german": "werden",
+            "arabic": ""
+          },
+          {
+            "german": "wehtun",
+            "arabic": ""
+          },
+          {
+            "german": "wiederholen",
+            "arabic": ""
+          },
+          {
+            "german": "wissen",
+            "arabic": ""
+          },
+          {
+            "german": "wohnen",
+            "arabic": ""
+          },
+          {
+            "german": "wünschen",
+            "arabic": ""
+          },
+          {
+            "german": "zahlen",
+            "arabic": ""
+          },
+          {
+            "german": "zeichnen",
+            "arabic": ""
+          },
+          {
+            "german": "zeigen",
+            "arabic": ""
+          },
+          {
+            "german": "zuhören",
+            "arabic": ""
+          },
+          {
+            "german": "zumachen",
+            "arabic": ""
+          },
+          {
+            "german": "zurückfahren",
+            "arabic": ""
+          },
+          {
+            "german": "zurückrufen",
+            "arabic": ""
+          },
+          {
+            "german": "zurückkommen",
+            "arabic": ""
+          },
+          {
+            "german": "zusammenbleiben",
+            "arabic": ""
+          },
+          {
+            "german": "zusammenpassen",
+            "arabic": ""
+          }
+        ],
+        "verschiedenes": [
+          {
+            "german": "überall",
+            "arabic": ""
+          },
+          {
+            "german": "überhaupt",
+            "arabic": ""
+          },
+          {
+            "german": "unbedingt",
+            "arabic": ""
+          },
+          {
+            "german": "unbekannt",
+            "arabic": ""
+          },
+          {
+            "german": "unten",
+            "arabic": ""
+          },
+          {
+            "german": "unterwegs",
+            "arabic": ""
+          },
+          {
+            "german": "verboten",
+            "arabic": ""
+          },
+          {
+            "german": "verschieden",
+            "arabic": ""
+          },
+          {
+            "german": "vielleicht",
+            "arabic": ""
+          },
+          {
+            "german": "vor allem",
+            "arabic": ""
+          },
+          {
+            "german": "vorbei",
+            "arabic": ""
+          },
+          {
+            "german": "vorhanden",
+            "arabic": ""
+          },
+          {
+            "german": "vorher",
+            "arabic": ""
+          },
+          {
+            "german": "vorne",
+            "arabic": ""
+          },
+          {
+            "german": "vorsichtig",
+            "arabic": ""
+          },
+          {
+            "german": "während",
+            "arabic": ""
+          },
+          {
+            "german": "warm",
+            "arabic": ""
+          },
+          {
+            "german": "weg",
+            "arabic": ""
+          },
+          {
+            "german": "weiter",
+            "arabic": ""
+          },
+          {
+            "german": "wunderbar",
+            "arabic": ""
+          },
+          {
+            "german": "ziemlich",
+            "arabic": ""
+          },
+          {
+            "german": "zuerst",
+            "arabic": ""
+          },
+          {
+            "german": "zum Glück",
+            "arabic": ""
+          },
+          {
+            "german": "zum Schluss",
+            "arabic": ""
+          },
+          {
+            "german": "zurück",
+            "arabic": ""
+          },
+          {
+            "german": "zurzeit",
+            "arabic": ""
+          },
+          {
+            "german": "zusammen",
+            "arabic": ""
+          },
+          {
+            "german": "zufrieden",
+            "arabic": ""
+          }
+        ]
+      }
+    }
+  ]
+}

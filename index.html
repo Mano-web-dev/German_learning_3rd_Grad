@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="shortcut icon" href="flag.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>German Mastery - تعلم الألمانية</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-bg-color text-text-main min-h-screen flex justify-center items-center p-2 sm:p-0">
+    <!-- Info Button -->
+    <button id="info-btn" class="fixed top-4 left-4 w-10 h-10 rounded-full bg-primary text-bg-color border-none text-xl cursor-pointer shadow-lg z-[1000] flex items-center justify-center hover:scale-110 transition-transform"><i class="fa-solid fa-circle-info text-cyan-700"></i></button>
+
+    <!-- Info Modal -->
+    <div id="info-modal" class="hidden fixed inset-0 bg-bg-color/90 backdrop-blur-md justify-center items-center z-[9999] p-5">
+        <div class="modal-content relative max-w-[500px] w-full bg-card-bg rounded-[25px] p-10 border-2 border-primary shadow-2xl animate-[modalFadeIn_0.3s_ease-out]">
+            <span id="close-info" class="absolute top-4 left-4 text-3xl cursor-pointer text-text-muted hover:text-white">×</span>
+            <h2 class="text-3xl mb-3 text-text-main mt-0 font-bold">كيف يعمل الموقع؟ 🌟</h2>
+            <div class="text-right my-6 leading-relaxed text-text-main">
+                <p class="mb-4 pb-2 border-b border-border-color"><strong>📚 مود التعليم:</strong> ابدأ بدراسة الكلمات. يجب إتقان 70% من إجمالي كلمات الدرس لفتح وضع التسميع.</p>
+                <p class="mb-4 pb-2 border-b border-border-color"><strong>🎯 مود التسميع:</strong> اختبار حقيقي لذاكرتك للكلمات التي أتقنتها مسبقاً.</p>
+                <p class="mb-4 pb-2 border-b border-border-color"><strong>🧠 التسميع الذكي:</strong> إذا أخطأت بشكل بسيط، ستظهر الكلمة لثوانٍ. إذا كتبت الإجابة بعد اختفائها، تُحسب "صح من أول مرة".</p>
+                <p class="mb-4 pb-2 border-b border-border-color"><strong>💡 مساعدة:</strong> اكتب كلمة <code class="text-primary">show</code> في خانة الإجابة لإظهار الكلمة فوراً.</p>
+                <p class="mb-0 pb-2"><strong>📈 التقدم:</strong> يتم حفظ تقدمك آلياً وتتبع نسبة تحسنك بين كل جلسة وأخرى.</p>
+            </div>
+            <button id="info-understand-btn" class="w-full sm:w-auto py-3.5 px-7 border-none rounded-[15px] text-[1.1rem] font-bold cursor-pointer transition-all bg-primary text-bg-color shadow-md hover:-translate-y-1 hover:shadow-lg flex items-center justify-center gap-2">فهمت!</button>
+        </div>
+    </div>
+
+    <div class="container w-[90%] max-w-[600px] text-center">
+        <!-- شاشة اختيار المود -->
+        <div id="mode-screen" class="card bg-card-bg p-10 rounded-[25px] shadow-2xl transition-all m-4">
+            <h1 class="text-4xl mb-3 text-primary mt-0 font-bold">مرحباً بك في رحلة التعلم 🌟</h1>
+            <p class="text-text-muted mb-6 text-base">اختر وضع التشغيل الذي تريده:</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-6">
+                <button id="mode-learning-btn" class="group bg-card-bg text-text-main border-2 border-border-color p-6 rounded-[18px] cursor-pointer font-bold transition-all shadow-md flex flex-col items-center justify-center gap-3 hover:-translate-y-1 hover:border-primary hover:shadow-xl">
+                    <span class="text-4xl leading-none">📚</span>
+                    <span class="text-[1.2rem] text-primary">مود التعليم</span>
+                    <small class="text-[0.85rem] text-text-muted mt-1 block group-hover:text-text-main">افتح الدروس وأتقن الكلمات</small>
+                </button>
+                <button id="mode-practice-btn" class="group bg-card-bg text-text-main border-2 border-border-color p-6 rounded-[18px] cursor-pointer font-bold transition-all shadow-md flex flex-col items-center justify-center gap-3 hover:-translate-y-1 hover:border-primary hover:shadow-xl">
+                    <span class="text-4xl leading-none">🎯</span>
+                    <span class="text-[1.2rem] text-primary">مود التسميع</span>
+                    <small class="text-[0.85rem] text-text-muted mt-1 block group-hover:text-text-main">اختبر ذاكرتك (للمتقنين فقط)</small>
+                </button>
+            </div>
+        </div>
+
+        <!-- القائمة الرئيسية -->
+        <div id="main-menu" class="hidden card bg-card-bg p-10 rounded-[25px] shadow-2xl transition-all m-4">
+            <div class="flex justify-between items-center mb-6">
+                <button id="back-to-mode-btn" class="bg-none border-none text-text-muted cursor-pointer text-base py-2 px-4 transition-colors hover:text-white">⬅️ رجوع</button>
+                <h1 id="menu-title" class="text-3xl text-primary font-bold">قائمة الدروس</h1>
+            </div>
+            <div id="lessons-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-6"></div>
+        </div>
+
+        <!-- إعدادات الدرس -->
+        <div id="setup-screen" class="hidden card bg-card-bg p-10 rounded-[25px] shadow-2xl transition-all m-4">
+            <h2 class="text-3xl mb-3 text-text-main font-bold">إعدادات الدرس</h2>
+            <h3 id="selected-lesson-title" class="text-2xl mb-4 text-primary font-bold">الدرس</h3>
+            <p class="text-text-muted mb-6 text-base text-right">إجمالي الكلمات: <span id="total-lesson-words">0</span></p>
+            
+            <div class="flex flex-col gap-3 mb-6 items-end">
+                <label for="word-count" class="text-base text-text-muted mb-1">عدد الكلمات المطلوب تسميعها:</label>
+                <input type="number" id="word-count" value="5" min="1" class="p-3 rounded-xl border-2 border-border-color bg-bg-color text-text-main text-[1.1rem] text-right w-full outline-none focus:border-primary">
+            </div>
+            
+            <div class="flex flex-col gap-3 mb-6 items-end">
+                <label for="study-mode-select" class="text-base text-text-muted mb-1">اتجاه التسميع:</label>
+                <select id="study-mode-select" class="p-3 rounded-xl border-2 border-border-color bg-bg-color text-text-main text-[1.1rem] text-right w-full outline-none focus:border-primary">
+                    <option value="arabic-to-german">عربي ⬅️ ألماني</option>
+                    <option value="german-to-arabic">ألماني ⬅️ عربي</option>
+                </select>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-2 justify-center">
+                <button id="start-practice-btn" class="py-3.5 px-7 border-none rounded-[15px] text-[1.1rem] font-bold cursor-pointer transition-all bg-primary text-bg-color shadow-md hover:-translate-y-1 hover:shadow-lg flex items-center justify-center gap-2">ابدأ الآن 🚀</button>
+                <button id="cancel-setup-btn" class="py-3.5 px-7 border-2 border-primary rounded-[15px] text-[1.1rem] font-bold cursor-pointer transition-all bg-card-bg text-primary hover:-translate-y-1 flex items-center justify-center gap-2">إلغاء</button>
+            </div>
+        </div>
+
+        <!-- شاشة التدريب -->
+        <div id="practice-screen" class="hidden card bg-card-bg p-10 rounded-[25px] shadow-2xl transition-all m-4">
+            <div class="bg-border-color rounded-xl h-3 mb-6 overflow-hidden">
+                <div id="progress-bar" class="h-full w-0 bg-primary rounded-xl transition-[width] duration-500 ease-in-out"></div>
+            </div>
+            <div class="flex justify-between items-center mb-8">
+                <span id="category-label" class="bg-secondary py-1.5 px-4 rounded-[20px] text-[0.85rem] font-bold text-text-main">CATEGORY</span>
+                <span id="progress-text" class="text-text-muted">كلمة 1 من 5</span>
+            </div>
+            <div id="word-display" class="text-[2rem] sm:text-[2.8rem] font-bold my-12 text-accent min-h-[60px] flex items-center justify-center">الكلمة</div>
+            <div class="relative mb-6">
+                <input type="text" id="user-input" autocomplete="off" placeholder="اكتب الإجابة هنا..." class="p-3 rounded-xl border-2 border-border-color bg-bg-color text-text-main text-[1.1rem] text-right w-full outline-none focus:border-primary">
+                <div id="feedback" class="mt-4 font-bold min-h-[1.5rem]"></div>
+            </div>
+            <div class="flex justify-center">
+                <button id="end-session-btn" class="py-3.5 px-7 border-2 border-primary rounded-[15px] text-[1.1rem] font-bold cursor-pointer transition-all bg-card-bg text-primary hover:-translate-y-1 flex items-center justify-center gap-2">إنهاء الجلسة ❌</button>
+            </div>
+        </div>
+
+        <!-- شاشة النتائج -->
+        <div id="result-screen" class="hidden card bg-card-bg p-10 rounded-[25px] shadow-2xl transition-all m-4">
+            <h2 class="text-3xl mb-3 text-text-main font-bold">النتيجة النهائية 🏆</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 my-8">
+                <div class="bg-bg-color p-6 rounded-[15px] border border-border-color shadow-sm">
+                    <span class="block text-[0.9rem] text-text-muted mb-2">صح من أول مرة</span>
+                    <span id="stat-first-try" class="text-[2rem] font-bold text-primary">0</span>
+                </div>
+                <div class="bg-bg-color p-6 rounded-[15px] border border-border-color shadow-sm">
+                    <span class="block text-[0.9rem] text-text-muted mb-2">أخطاء</span>
+                    <span id="stat-incorrect" class="text-[2rem] font-bold text-primary">0</span>
+                </div>
+                <div class="bg-bg-color p-6 rounded-[15px] border border-border-color shadow-sm">
+                    <span class="block text-[0.9rem] text-text-muted mb-2">استخدام المساعدة</span>
+                    <span id="stat-show" class="text-[2rem] font-bold text-primary">0</span>
+                </div>
+            </div>
+            <div id="mastery-message" class="text-[1.2rem] mt-8 mb-10 p-4 rounded-xl bg-primary/10 text-primary border border-primary"></div>
+            <div id="improvement-message" class="mt-2.5 text-base text-text-muted"></div>
+            <div class="flex flex-col sm:flex-row gap-3 justify-center mt-10">
+                <button id="return-to-menu-btn" class="w-full sm:w-auto py-3.5 px-7 border-none rounded-[15px] text-[1.1rem] font-bold cursor-pointer transition-all bg-primary text-bg-color shadow-md hover:-translate-y-1 hover:shadow-lg flex items-center justify-center gap-2">العودة للقائمة</button>
+                <button id="reset-progress-btn" class="w-full sm:w-auto py-3.5 px-7 border-2 border-error rounded-[15px] text-[1.1rem] font-bold cursor-pointer transition-all bg-card-bg text-error hover:bg-error/10 hover:-translate-y-1 flex items-center justify-center gap-2">إعادة ضبط التقدم 🔄</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="src/script.js"></script>
+</body>
+</html>
